@@ -1,5 +1,5 @@
 {
-  "wersja": "2026.1125",
+  "wersja": "2026.1205",
   "liczba_piosenek": 63,
   "piosenki": [
     {
@@ -12,8 +12,8 @@
         "Piosenka nagrodzona w konkursie na piosenkę harcerską w 1962 roku",
         "wyk. Stare Sęki"
       ],
-      "tekst": "Będziemy dumni niesłychanie,\ngdy zastęp nowy namiot dostanie.\nSzyk niedościgły, prosto spod igły,\nogólny podziw i uznanie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nOd wojska mamy go w prezencie,\nczas wyrył na nim swoje pieczęcie.\nJakie legendy, jakie gawędy\ndrzemią ukryte w tym brezencie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nBo w tej podszytej wiatrem budzie,\npod skołatanym dachem płóciennym\nzżyli się ludzie w żołnierskim trudzie,\na może nawet i wojennym.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nNiejedna służba jest mu znana,\nlepsza i gorsza losu odmiana.\nWytrzyma jeszcze burze i deszcze,\nwięc uszanujmy weterana.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)",
-      "lyrics": "Będziemy dumni niesłychanie,\ngdy zastęp nowy namiot dostanie.\nSzyk niedościgły, prosto spod igły,\nogólny podziw i uznanie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nOd wojska mamy go w prezencie,\nczas wyrył na nim swoje pieczęcie.\nJakie legendy, jakie gawędy\ndrzemią ukryte w tym brezencie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nBo w tej podszytej wiatrem budzie,\npod skołatanym dachem płóciennym\nzżyli się ludzie w żołnierskim trudzie,\na może nawet i wojennym.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nNiejedna służba jest mu znana,\nlepsza i gorsza losu odmiana.\nWytrzyma jeszcze burze i deszcze,\nwięc uszanujmy weterana.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)",
+      "tekst": "Będziemy dumni niesłychanie,\ngdy zastęp nowy namiot dostanie.\nSzyk niedościgły, prosto spod igły,\nogólny podziw i uznanie.\nogólny podziw i uznanie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nOd wojska mamy go w prezencie,\nczas wyrył na nim swoje pieczęcie.\nJakie legendy, jakie gawędy\ndrzemią ukryte w tym brezencie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nBo w tej podszytej wiatrem budzie,\npod skołatanym dachem płóciennym\nzżyli się ludzie w żołnierskim trudzie,\na może nawet i wojennym.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nNiejedna służba jest mu znana,\nlepsza i gorsza losu odmiana.\nWytrzyma jeszcze burze i deszcze,\nwięc uszanujmy weterana.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)",
+      "lyrics": "Będziemy dumni niesłychanie,\ngdy zastęp nowy namiot dostanie.\nSzyk niedościgły, prosto spod igły,\nogólny podziw i uznanie.\nogólny podziw i uznanie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nOd wojska mamy go w prezencie,\nczas wyrył na nim swoje pieczęcie.\nJakie legendy, jakie gawędy\ndrzemią ukryte w tym brezencie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nBo w tej podszytej wiatrem budzie,\npod skołatanym dachem płóciennym\nzżyli się ludzie w żołnierskim trudzie,\na może nawet i wojennym.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nNiejedna służba jest mu znana,\nlepsza i gorsza losu odmiana.\nWytrzyma jeszcze burze i deszcze,\nwięc uszanujmy weterana.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)",
       "wersy": [
         {
           "typ": "zwrotka",
@@ -30,6 +30,12 @@
         {
           "typ": "zwrotka",
           "tekst": "Szyk niedościgły, prosto spod igły,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "ogólny podziw i uznanie.",
           "styl_zrodlowy": "Zwrotka1",
           "odstep_przed": false
         },
@@ -4406,8 +4412,8 @@
         "sł. Ks. Władysław Piątkiewicz",
         "muz. Ks. Władysław Piątkiewicz"
       ],
-      "tekst": "Jak długo w sercu naszem\nchoć kropla polskiej krwi.\nJak długo w ręku naszem\nOgnista szabla lśni.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.,\nZwycięży polski lud.\nJak długo z gór karpackich\nbrzmi polskiej pieśni ton.\nJak długo wśród ziem lackich\ngra zygmuntowski dzwon.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.,\nZwycięży polski lud.\nJak długo święta wiara\nożywia polską krew.\nStać będzie Polska stara\nbo każdy Polak lew!\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.,\nZwycięży polski lud.",
-      "lyrics": "Jak długo w sercu naszem\nchoć kropla polskiej krwi.\nJak długo w ręku naszem\nOgnista szabla lśni.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.,\nZwycięży polski lud.\nJak długo z gór karpackich\nbrzmi polskiej pieśni ton.\nJak długo wśród ziem lackich\ngra zygmuntowski dzwon.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.,\nZwycięży polski lud.\nJak długo święta wiara\nożywia polską krew.\nStać będzie Polska stara\nbo każdy Polak lew!\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.,\nZwycięży polski lud.",
+      "tekst": "Jak długo w sercu naszem\nchoć kropla polskiej krwi.\nJak długo w ręku naszem\nognista szabla lśni.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud.\nJak długo z gór karpackich\nbrzmi polskiej pieśni ton.\nJak długo wśród ziem lackich\ngra zygmuntowski dzwon.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud.\nJak długo święta wiara\nożywia polską krew.\nStać będzie Polska stara\nbo każdy Polak lew!\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud.",
+      "lyrics": "Jak długo w sercu naszem\nchoć kropla polskiej krwi.\nJak długo w ręku naszem\nognista szabla lśni.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud.\nJak długo z gór karpackich\nbrzmi polskiej pieśni ton.\nJak długo wśród ziem lackich\ngra zygmuntowski dzwon.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud.\nJak długo święta wiara\nożywia polską krew.\nStać będzie Polska stara\nbo każdy Polak lew!\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud.",
       "wersy": [
         {
           "typ": "zwrotka",
@@ -4429,7 +4435,7 @@
         },
         {
           "typ": "zwrotka",
-          "tekst": "Ognista szabla lśni.",
+          "tekst": "ognista szabla lśni.",
           "styl_zrodlowy": "Zwrotka1",
           "odstep_przed": false
         },
@@ -4447,7 +4453,7 @@
         },
         {
           "typ": "refren",
-          "tekst": "Zwycięży orzeł biały.,",
+          "tekst": "Zwycięży orzeł biały.",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -4495,7 +4501,7 @@
         },
         {
           "typ": "refren",
-          "tekst": "Zwycięży orzeł biały.,",
+          "tekst": "Zwycięży orzeł biały.",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -4543,7 +4549,7 @@
         },
         {
           "typ": "refren",
-          "tekst": "Zwycięży orzeł biały.,",
+          "tekst": "Zwycięży orzeł biały.",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -11281,7 +11287,7 @@
       "id": "ss-001",
       "title": "Stare namioty – Hymn Kręgu",
       "author": "sł. Jerzy Litwiniuk | muz. Jerzy Smoczyński | Piosenka nagrodzona w konkursie na piosenkę harcerską w 1962 roku | wyk. Stare Sęki",
-      "lyrics": "Będziemy dumni niesłychanie,\ngdy zastęp nowy namiot dostanie.\nSzyk niedościgły, prosto spod igły,\nogólny podziw i uznanie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nOd wojska mamy go w prezencie,\nczas wyrył na nim swoje pieczęcie.\nJakie legendy, jakie gawędy\ndrzemią ukryte w tym brezencie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nBo w tej podszytej wiatrem budzie,\npod skołatanym dachem płóciennym\nzżyli się ludzie w żołnierskim trudzie,\na może nawet i wojennym.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nNiejedna służba jest mu znana,\nlepsza i gorsza losu odmiana.\nWytrzyma jeszcze burze i deszcze,\nwięc uszanujmy weterana.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)"
+      "lyrics": "Będziemy dumni niesłychanie,\ngdy zastęp nowy namiot dostanie.\nSzyk niedościgły, prosto spod igły,\nogólny podziw i uznanie.\nogólny podziw i uznanie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nOd wojska mamy go w prezencie,\nczas wyrył na nim swoje pieczęcie.\nJakie legendy, jakie gawędy\ndrzemią ukryte w tym brezencie.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nBo w tej podszytej wiatrem budzie,\npod skołatanym dachem płóciennym\nzżyli się ludzie w żołnierskim trudzie,\na może nawet i wojennym.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)\nNiejedna służba jest mu znana,\nlepsza i gorsza losu odmiana.\nWytrzyma jeszcze burze i deszcze,\nwięc uszanujmy weterana.\nNowe namioty są jak marzenie,\nnowe namioty robią wrażenie.\nLecz stary namiot zachował twarz,\nbo który namiot ma taki staż? (2x)"
     },
     {
       "id": "ss-002",
@@ -11419,7 +11425,7 @@
       "id": "ss-024",
       "title": "Jak długo w sercu naszym",
       "author": "sł. Ks. Władysław Piątkiewicz | muz. Ks. Władysław Piątkiewicz",
-      "lyrics": "Jak długo w sercu naszem\nchoć kropla polskiej krwi.\nJak długo w ręku naszem\nOgnista szabla lśni.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.,\nZwycięży polski lud.\nJak długo z gór karpackich\nbrzmi polskiej pieśni ton.\nJak długo wśród ziem lackich\ngra zygmuntowski dzwon.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.,\nZwycięży polski lud.\nJak długo święta wiara\nożywia polską krew.\nStać będzie Polska stara\nbo każdy Polak lew!\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.,\nZwycięży polski lud."
+      "lyrics": "Jak długo w sercu naszem\nchoć kropla polskiej krwi.\nJak długo w ręku naszem\nognista szabla lśni.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud.\nJak długo z gór karpackich\nbrzmi polskiej pieśni ton.\nJak długo wśród ziem lackich\ngra zygmuntowski dzwon.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud.\nJak długo święta wiara\nożywia polską krew.\nStać będzie Polska stara\nbo każdy Polak lew!\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud."
     },
     {
       "id": "ss-025",
