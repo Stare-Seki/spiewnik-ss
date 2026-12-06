@@ -1,6 +1,6 @@
 {
-  "wersja": "2026.1205",
-  "liczba_piosenek": 63,
+  "wersja": "2026.1206",
+  "liczba_piosenek": 64,
   "piosenki": [
     {
       "id": "ss-001",
@@ -4152,6 +4152,230 @@
     },
     {
       "id": "ss-022",
+      "tytul": "Hej żeglujże żeglarzu",
+      "title": "Hej żeglujże żeglarzu",
+      "autorzy_i_informacje": [
+        "sł. ???",
+        "muz. ???",
+        "wyk. Męski Chór Szantowy „Zawisza Czarny”"
+      ],
+      "tekst": "Pozdrowione bądźcie morza, oceany i lądy,\nktórych blady rozpierzcha się świt. /2x\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nJakże ja mam żeglować,\ngdy na świecie ciemna noc.\nZapal drzazgę albo dwie,\nprzyżeglujże Ty do mnie\nżeglarzu hej, żeglarzu hej.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nKiedy burza sroży się,\nkiedy wicher żagle rwie,\ngdy bezdenny kipi nurt,\nBałtyk huczy wokół burt\nżeglarzu hej, żeglarzu hej.\nHej żeglujże żeglarzu całą nockę po morzu,\nHej żeglujże, hej żeglujże całą nockę po morzu,\nHej żeglujże żeglarzu całą nockę po morzu,\nHej żeglujże, hej żeglujże całą nockę po morzu,\nGdy bezdenny kipi nurt,\nBałtyk huczy wokół burt.\nMężne serce, silna dłoń\npokonują morską toń\nżeglarzu hej, żeglarzu hej.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.",
+      "lyrics": "Pozdrowione bądźcie morza, oceany i lądy,\nktórych blady rozpierzcha się świt. /2x\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nJakże ja mam żeglować,\ngdy na świecie ciemna noc.\nZapal drzazgę albo dwie,\nprzyżeglujże Ty do mnie\nżeglarzu hej, żeglarzu hej.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nKiedy burza sroży się,\nkiedy wicher żagle rwie,\ngdy bezdenny kipi nurt,\nBałtyk huczy wokół burt\nżeglarzu hej, żeglarzu hej.\nHej żeglujże żeglarzu całą nockę po morzu,\nHej żeglujże, hej żeglujże całą nockę po morzu,\nHej żeglujże żeglarzu całą nockę po morzu,\nHej żeglujże, hej żeglujże całą nockę po morzu,\nGdy bezdenny kipi nurt,\nBałtyk huczy wokół burt.\nMężne serce, silna dłoń\npokonują morską toń\nżeglarzu hej, żeglarzu hej.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Pozdrowione bądźcie morza, oceany i lądy,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "których blady rozpierzcha się świt. /2x",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże żeglarzu całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże, hej żeglujże całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Jakże ja mam żeglować,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "gdy na świecie ciemna noc.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Zapal drzazgę albo dwie,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "przyżeglujże Ty do mnie",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "żeglarzu hej, żeglarzu hej.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże żeglarzu całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże, hej żeglujże całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże żeglarzu całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże, hej żeglujże całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Kiedy burza sroży się,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "kiedy wicher żagle rwie,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "gdy bezdenny kipi nurt,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Bałtyk huczy wokół burt",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "żeglarzu hej, żeglarzu hej.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże żeglarzu całą nockę po morzu,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże, hej żeglujże całą nockę po morzu,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże żeglarzu całą nockę po morzu,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże, hej żeglujże całą nockę po morzu,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Gdy bezdenny kipi nurt,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Bałtyk huczy wokół burt.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Mężne serce, silna dłoń",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "pokonują morską toń",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "żeglarzu hej, żeglarzu hej.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże żeglarzu całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże, hej żeglujże całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże żeglarzu całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże, hej żeglujże całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże żeglarzu całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże, hej żeglujże całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże żeglarzu całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Hej żeglujże, hej żeglujże całą nockę po morzu.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        }
+      ]
+    },
+    {
+      "id": "ss-023",
       "tytul": "Idziemy w jasną dal",
       "title": "Idziemy w jasną dal",
       "autorzy_i_informacje": [
@@ -4218,7 +4442,7 @@
       ]
     },
     {
-      "id": "ss-023",
+      "id": "ss-024",
       "tytul": "Ja mam tylko jeden świat",
       "title": "Ja mam tylko jeden świat",
       "autorzy_i_informacje": [
@@ -4399,7 +4623,7 @@
       ]
     },
     {
-      "id": "ss-024",
+      "id": "ss-025",
       "tytul": "Jak długo w sercu naszym",
       "title": "Jak długo w sercu naszym",
       "autorzy_i_informacje": [
@@ -4556,7 +4780,7 @@
       ]
     },
     {
-      "id": "ss-025",
+      "id": "ss-026",
       "tytul": "Jak dobrze nam",
       "title": "Jak dobrze nam",
       "autorzy_i_informacje": [
@@ -4769,7 +4993,7 @@
       "mp3": "jak-dobrze-nam.mp3"
     },
     {
-      "id": "ss-026",
+      "id": "ss-027",
       "tytul": "Jak to miło wędrować",
       "title": "Jak to miło wędrować",
       "autorzy_i_informacje": [
@@ -4938,7 +5162,7 @@
       ]
     },
     {
-      "id": "ss-027",
+      "id": "ss-028",
       "tytul": "Jurka gitara",
       "title": "Jurka gitara",
       "autorzy_i_informacje": [
@@ -5047,7 +5271,7 @@
       ]
     },
     {
-      "id": "ss-028",
+      "id": "ss-029",
       "tytul": "Już rozpaliło się ognisko",
       "title": "Już rozpaliło się ognisko",
       "autorzy_i_informacje": [
@@ -5158,7 +5382,7 @@
       "mp3": "juz-rozpalilo-sie-ognisko.mp3"
     },
     {
-      "id": "ss-029",
+      "id": "ss-030",
       "tytul": "Kara Kum",
       "title": "Kara Kum",
       "autorzy_i_informacje": [
@@ -5315,7 +5539,7 @@
       ]
     },
     {
-      "id": "ss-030",
+      "id": "ss-031",
       "tytul": "Kaszubskie noce",
       "title": "Kaszubskie noce",
       "autorzy_i_informacje": [
@@ -5496,7 +5720,7 @@
       ]
     },
     {
-      "id": "ss-031",
+      "id": "ss-032",
       "tytul": "Komu dzwonią",
       "title": "Komu dzwonią",
       "autorzy_i_informacje": [
@@ -5653,7 +5877,7 @@
       ]
     },
     {
-      "id": "ss-032",
+      "id": "ss-033",
       "tytul": "Krajka",
       "title": "Krajka",
       "autorzy_i_informacje": [
@@ -5798,7 +6022,7 @@
       ]
     },
     {
-      "id": "ss-033",
+      "id": "ss-034",
       "tytul": "Lilijka biała u czoła",
       "title": "Lilijka biała u czoła",
       "autorzy_i_informacje": [
@@ -5883,7 +6107,7 @@
       ]
     },
     {
-      "id": "ss-034",
+      "id": "ss-035",
       "tytul": "Morze, nasze morze",
       "title": "Morze, nasze morze",
       "autorzy_i_informacje": [
@@ -6004,7 +6228,7 @@
       ]
     },
     {
-      "id": "ss-035",
+      "id": "ss-036",
       "tytul": "Nad Brazylią",
       "title": "Nad Brazylią",
       "autorzy_i_informacje": [
@@ -6125,7 +6349,7 @@
       ]
     },
     {
-      "id": "ss-036",
+      "id": "ss-037",
       "tytul": "Na szlakach \"Kormorana”",
       "title": "Na szlakach \"Kormorana”",
       "autorzy_i_informacje": [
@@ -6480,7 +6704,7 @@
       ]
     },
     {
-      "id": "ss-037",
+      "id": "ss-038",
       "tytul": "Nie masz jak harcerze",
       "title": "Nie masz jak harcerze",
       "autorzy_i_informacje": [
@@ -6589,7 +6813,7 @@
       ]
     },
     {
-      "id": "ss-038",
+      "id": "ss-039",
       "tytul": "Nie starzejemy się",
       "title": "Nie starzejemy się",
       "autorzy_i_informacje": [
@@ -6746,7 +6970,7 @@
       ]
     },
     {
-      "id": "ss-039",
+      "id": "ss-040",
       "tytul": "Obozowe tango",
       "title": "Obozowe tango",
       "autorzy_i_informacje": [
@@ -6903,7 +7127,7 @@
       ]
     },
     {
-      "id": "ss-040",
+      "id": "ss-041",
       "tytul": "Paloma",
       "title": "Paloma",
       "autorzy_i_informacje": [
@@ -7060,7 +7284,7 @@
       ]
     },
     {
-      "id": "ss-041",
+      "id": "ss-042",
       "tytul": "Pieniążki",
       "title": "Pieniążki",
       "autorzy_i_informacje": [
@@ -7481,7 +7705,7 @@
       ]
     },
     {
-      "id": "ss-042",
+      "id": "ss-043",
       "tytul": "Pieśń pożegnalna",
       "title": "Pieśń pożegnalna",
       "autorzy_i_informacje": [
@@ -7639,7 +7863,7 @@
       ]
     },
     {
-      "id": "ss-043",
+      "id": "ss-044",
       "tytul": "Piosenka instruktorska",
       "title": "Piosenka instruktorska",
       "autorzy_i_informacje": [
@@ -7892,7 +8116,7 @@
       ]
     },
     {
-      "id": "ss-044",
+      "id": "ss-045",
       "tytul": "Płonie ognisko i szumią knieje",
       "title": "Płonie ognisko i szumią knieje",
       "autorzy_i_informacje": [
@@ -8097,7 +8321,7 @@
       ]
     },
     {
-      "id": "ss-045",
+      "id": "ss-046",
       "tytul": "Płonie ognisko w lesie",
       "title": "Płonie ognisko w lesie",
       "autorzy_i_informacje": [
@@ -8254,7 +8478,7 @@
       ]
     },
     {
-      "id": "ss-046",
+      "id": "ss-047",
       "tytul": "Pod żaglami Zawiszy",
       "title": "Pod żaglami Zawiszy",
       "autorzy_i_informacje": [
@@ -8365,7 +8589,7 @@
       "mp3": "to-zawisza-nasz-czarny.mp3"
     },
     {
-      "id": "ss-047",
+      "id": "ss-048",
       "tytul": "Pożegnania",
       "title": "Pożegnania",
       "autorzy_i_informacje": [
@@ -8522,7 +8746,7 @@
       ]
     },
     {
-      "id": "ss-048",
+      "id": "ss-049",
       "tytul": "Puszcza",
       "title": "Puszcza",
       "autorzy_i_informacje": [
@@ -8643,7 +8867,7 @@
       ]
     },
     {
-      "id": "ss-049",
+      "id": "ss-050",
       "tytul": "Raduje się serce",
       "title": "Raduje się serce",
       "autorzy_i_informacje": [
@@ -8716,7 +8940,7 @@
       ]
     },
     {
-      "id": "ss-050",
+      "id": "ss-051",
       "tytul": "Rozszumiały się wierzby płaczące",
       "title": "Rozszumiały się wierzby płaczące",
       "autorzy_i_informacje": [
@@ -8897,7 +9121,7 @@
       ]
     },
     {
-      "id": "ss-051",
+      "id": "ss-052",
       "tytul": "Rzeki to idące drogi",
       "title": "Rzeki to idące drogi",
       "autorzy_i_informacje": [
@@ -9054,7 +9278,7 @@
       ]
     },
     {
-      "id": "ss-052",
+      "id": "ss-053",
       "tytul": "Sen o Poznaniu",
       "title": "Sen o Poznaniu",
       "autorzy_i_informacje": [
@@ -9213,7 +9437,7 @@
       "mp3": "piosenka-o-poznaniu.mp3"
     },
     {
-      "id": "ss-053",
+      "id": "ss-054",
       "tytul": "Słoneczko",
       "title": "Słoneczko",
       "autorzy_i_informacje": [
@@ -9418,7 +9642,7 @@
       ]
     },
     {
-      "id": "ss-054",
+      "id": "ss-055",
       "tytul": "Sowa",
       "title": "Sowa",
       "autorzy_i_informacje": [
@@ -9611,7 +9835,7 @@
       ]
     },
     {
-      "id": "ss-055",
+      "id": "ss-056",
       "tytul": "Stokrotka",
       "title": "Stokrotka",
       "autorzy_i_informacje": [
@@ -9882,7 +10106,7 @@
       ]
     },
     {
-      "id": "ss-056",
+      "id": "ss-057",
       "tytul": "Sza",
       "title": "Sza",
       "autorzy_i_informacje": [
@@ -10045,7 +10269,7 @@
       ]
     },
     {
-      "id": "ss-057",
+      "id": "ss-058",
       "tytul": "Tokaj",
       "title": "Tokaj",
       "autorzy_i_informacje": [
@@ -10184,7 +10408,7 @@
       ]
     },
     {
-      "id": "ss-058",
+      "id": "ss-059",
       "tytul": "Upływa szybko życie",
       "title": "Upływa szybko życie",
       "autorzy_i_informacje": [
@@ -10413,7 +10637,7 @@
       ]
     },
     {
-      "id": "ss-059",
+      "id": "ss-060",
       "tytul": "Waraha",
       "title": "Waraha",
       "autorzy_i_informacje": [
@@ -10516,7 +10740,7 @@
       ]
     },
     {
-      "id": "ss-060",
+      "id": "ss-061",
       "tytul": "W piwnicznej izbie",
       "title": "W piwnicznej izbie",
       "autorzy_i_informacje": [
@@ -10679,7 +10903,7 @@
       ]
     },
     {
-      "id": "ss-061",
+      "id": "ss-062",
       "tytul": "Wieczorem",
       "title": "Wieczorem",
       "autorzy_i_informacje": [
@@ -10944,7 +11168,7 @@
       ]
     },
     {
-      "id": "ss-062",
+      "id": "ss-063",
       "tytul": "Wszystko co nasze Polsce oddamy",
       "title": "Wszystko co nasze Polsce oddamy",
       "autorzy_i_informacje": [
@@ -11119,7 +11343,7 @@
       ]
     },
     {
-      "id": "ss-063",
+      "id": "ss-064",
       "tytul": "Z gitarą pod ramię",
       "title": "Z gitarą pod ramię",
       "autorzy_i_informacje": [
@@ -11405,252 +11629,258 @@
     },
     {
       "id": "ss-022",
+      "title": "Hej żeglujże żeglarzu",
+      "author": "sł. ??? | muz. ??? | wyk. Męski Chór Szantowy „Zawisza Czarny”",
+      "lyrics": "Pozdrowione bądźcie morza, oceany i lądy,\nktórych blady rozpierzcha się świt. /2x\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nJakże ja mam żeglować,\ngdy na świecie ciemna noc.\nZapal drzazgę albo dwie,\nprzyżeglujże Ty do mnie\nżeglarzu hej, żeglarzu hej.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nKiedy burza sroży się,\nkiedy wicher żagle rwie,\ngdy bezdenny kipi nurt,\nBałtyk huczy wokół burt\nżeglarzu hej, żeglarzu hej.\nHej żeglujże żeglarzu całą nockę po morzu,\nHej żeglujże, hej żeglujże całą nockę po morzu,\nHej żeglujże żeglarzu całą nockę po morzu,\nHej żeglujże, hej żeglujże całą nockę po morzu,\nGdy bezdenny kipi nurt,\nBałtyk huczy wokół burt.\nMężne serce, silna dłoń\npokonują morską toń\nżeglarzu hej, żeglarzu hej.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu.\nHej żeglujże żeglarzu całą nockę po morzu.\nHej żeglujże, hej żeglujże całą nockę po morzu."
+    },
+    {
+      "id": "ss-023",
       "title": "Idziemy w jasną dal",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Idziemy w jasną z błękitu utkaną dal\ndrogą wśród łąk, pół bezkresnych,\ni wśród mórz szumiących fal.\nCicho, szeroko jak okiem spojrzenie śle.\nJakieś się snują marzenia\nw wieczornej spowitej mgle.\nIdziemy naprzód i ciągle pniemy się wzwyż,\nBy zdobyć szczyt ideału.\nŚwietlany harcerski krzyż."
     },
     {
-      "id": "ss-023",
+      "id": "ss-024",
       "title": "Ja mam tylko jeden świat",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Kiedy w piątek słońce świeci,\nserce mi do góry wzlata.\nŻe w sobotę wezmę plecak\nW podróż do mojego świata.\nBo ja mam tylko jeden świat:\nsłońce, góry, pola, wiatr.\nI nic mnie więcej nie obchodzi,\nbom turystą się urodził.\nDla mnie w mieście jest za ciasno\nwśród pojazdów, kurzu, spalin.\nJa w zieloną jadę ciszę,\nw ścieżki pełne słodkich malin.\nBo ja mam tylko jeden świat:\nsłońce, góry, pola, wiatr.\nI nic mnie więcej nie obchodzi,\nbom turystą się urodził.\nMyślę leżąc pośród kwiatów,\nczy w jęczmienia żółtym łanie.\nCzy przypadkiem za pół wieku,\ncoś z tym światem się nie stanie.\nBo ja mam tylko jeden świat:\nsłońce, góry, pola, wiatr.\nI nic mnie więcej nie obchodzi,\nbom turystą się urodził.\nChciałbym, żeby ten mój świat\nprzetrwał jeszcze tysiąc lat.\nŻeby mogły nasze dzieci\nz tego świata też się cieszyć."
     },
     {
-      "id": "ss-024",
+      "id": "ss-025",
       "title": "Jak długo w sercu naszym",
       "author": "sł. Ks. Władysław Piątkiewicz | muz. Ks. Władysław Piątkiewicz",
       "lyrics": "Jak długo w sercu naszem\nchoć kropla polskiej krwi.\nJak długo w ręku naszem\nognista szabla lśni.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud.\nJak długo z gór karpackich\nbrzmi polskiej pieśni ton.\nJak długo wśród ziem lackich\ngra zygmuntowski dzwon.\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud.\nJak długo święta wiara\nożywia polską krew.\nStać będzie Polska stara\nbo każdy Polak lew!\nStać będzie kraj nasz cały.\nStać będzie Piastów gród.\nZwycięży orzeł biały.\nZwycięży polski lud."
     },
     {
-      "id": "ss-025",
+      "id": "ss-026",
       "title": "Jak dobrze nam",
       "author": "sł. ??? | muz. ??? | wyk. Stare Sęki",
       "lyrics": "Jak dobrze nam zdobywać góry\ni młodą piersią chłonąć wiatr.\nPrężnymi stopy deptać chmury\ni palce ranić ostrzem Tatr.\nMieć w uszach szum,\nstrumieni śpiew,\na w żyłach roztętnioną krew.\nHejże hej, hejże ha,\nżyjmy więc, póki czas,\nbo kto wie, bo kto wie,\nkiedy znowu ujrzę was.\nJak dobrze nam głęboką nocą\nwędrować jasną wstęgą szos.\nPatrzeć, jak gwiazdy niebo złocą\ni czekać co przyniesie los.\nMieć w uszach szum,\nstrumieni śpiew,\na w żyłach roztętnioną krew.\nHejże hej, hejże ha,\nżyjmy więc, póki czas,\nbo kto wie, bo kto wie,\nkiedy znowu ujrzę was.\nJak dobrze nam po wielkich szczytach\nwracać w doliny, progi swe.\nPrzyjaciół jasne twarze witać,\no młoda duszo, raduj się!\nMieć w uszach szum,\nstrumieni śpiew,\na w żyłach roztętnioną krew.\nHejże hej, hejże ha,\nżyjmy więc, póki czas,\nbo kto wie, bo kto wie,\nkiedy znowu ujrzę was."
     },
     {
-      "id": "ss-026",
+      "id": "ss-027",
       "title": "Jak to miło wędrować",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Jak to miło wędrować z plecakiem.\nDrożynami z daleka od miast,\ngdy piosenką witają nas ptaki,\ngdy piosenką rozdzwoni się las.\nJak to miło nocować w namiocie.\nI raniutko na jasny wyjść świat.\nA tu szumią wysokie paprocie,\ni na liściach wesoło gra wiatr.\nWędrujemy, wędrujemy\nścieżynami zielonymi\nczy to słońce, czy to deszcz.\nWędrujemy po ojczystej naszej ziemi,\nby ją zwiedzić wzdłuż i wszerz.\nJak to miło pod cieniem jarzębin.\nIść na przełaj, to w górę, to w dół.\nGęstwę boru przenikać do głębin.\nPojąć życie owadów i pszczół.\nZbierać słodkie pachnące jagody.\nPoznać kwiaty z zapachów i nazw.\nPod drzewami się uczyć przyrody,\ngdy gromadą idziemy przez las.\nWędrujemy, wędrujemy\nścieżynami zielonymi\nczy to słońce, czy to deszcz.\nWędrujemy po ojczystej naszej ziemi,\nby ją zwiedzić wzdłuż i wszerz."
     },
     {
-      "id": "ss-027",
+      "id": "ss-028",
       "title": "Jurka gitara",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Zaczarowana była Jurka gitara,\na może on jej pół serca swego dał,\nchociaż była odrapaną i stara.\nWe wszystkich portach gdzie był, na niej grał.\nOna z Jurkiem po morzach pływała,\nrazem z Jurkiem schodziła na ląd.\nGdy był smutny cichutko płakała,\na gdy był wesół głos miała jak on.\nRaz Jurek zakochał się w dziewczynie.\nOn ją jedną na świecie tylko miał.\nI zapomniał o morzu i winie.\nI o gitarze z dziecinnych swych lat.\nLecz ta miłość się wkrótce skończyła.\nBo dziewczynę odebrał mu ktoś.\nOn się pienił i morza przeklinał.\nA swą gitarę roztrzaskał o ląd."
     },
     {
-      "id": "ss-028",
+      "id": "ss-029",
       "title": "Już rozpaliło się ognisko",
       "author": "sł. ??? | muz. ??? | wyk. Stare Sęki",
       "lyrics": "Już rozpaliło się ognisko\nDając nam dobrej wróżby znak.\nSiedliśmy wszyscy przy nim blisko,\nBo w całej Polsce siedzą tak.\nSiedzą harcerze przy płomieniach,\nCiepły blask ognia skupia ich.\nWszystko co złe to szuka cienia,\nDo światła dobro garnie się.\nMówiłeś druhu komendancie,\nŻe zaufanie do nas masz,\nŻe wierzysz w nasze szczere chęci,\nWszak ty harcerskie serca znasz.\nWarunki tylko warunkami,\nOd dawna już słyszymy to.\nLecz my jesteśmy harcerzami,\nI zwyciężymy wszelkie zło."
     },
     {
-      "id": "ss-029",
+      "id": "ss-030",
       "title": "Kara Kum",
       "author": "sł. Regina Walczak | muz. Regina Walczak",
       "lyrics": "W gęstym lesie widać cienie.\nKara kum o kara kum.\nTo na zwiady mkną jelenie.\nKara kum o kara kum.\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum o,\nkara kum o kara kum.\nNa polanie w środku lasu.\nKara kum o kara kum.\nUstawili rząd szałasów.\nKara kum o kara kum\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum o,\nkara kum o kara kum.\nRzekł raz jeleń do jelenia\nkara kum o kara kum.\nNie bój się własnego cienia.\nKara kum o kara kum.\nA gdy ujrzysz go w oddali,\npowiedz głośno hasło Kali\nKara kum o kara kum o,\nkara kum o kara kum."
     },
     {
-      "id": "ss-030",
+      "id": "ss-031",
       "title": "Kaszubskie noce",
       "author": "sł. Zbigniew Kowalczyk | muz. Zbigniew Kowalczyk",
       "lyrics": "Kaszubskie noce nad nami lśniące\nHarcerski krąg, ogniska blask\nGdy się tu znajdziesz wtedy zrozumiesz\nŻe wszystko to łączy nas\nTo szumi las, kołysze drzewa\nFala jeziora brzegi zalewa\nTu mały Giewont czoło pochyla\nA my siedzimy - harcerska brać\nI choć Ojczyzna jest tak daleko\nTo nasze myśli wciąż do niej mkną\nTam też wśród nocy płoną ogniska\nHarcerskie piosnki unosi wiatr\nTo szumi las, kołysze drzewa\nFala jeziora brzegi zalewa\nTu mały Giewont czoło pochyla\nA my siedzimy - harcerska brać\nA gdy drużyna znowu jest razem\nPłonie ognisko, gitara gra\nZnów wspominamy pierwsze wyprawy\nTrudy, radości- wspaniały czas\nTo szumi las, kołysze drzewa\nFala jeziora brzegi zalewa\nTu mały Giewont czoło pochyla\nA my siedzimy - harcerska brać\nCzy Ty pamiętasz pierwsze ognisko\nPierwsze spojrzenie, cudowna noc\nGwiazdy na niebie, byłeś tak blisko\nMówiłeś wtedy: \"Kocham Cię\" (A ja nie!)"
     },
     {
-      "id": "ss-031",
+      "id": "ss-032",
       "title": "Komu dzwonią",
       "author": "sł. Stanisław Grzesiuk | muz. Stanisław Grzesiuk",
       "lyrics": "Komu dzwonią, temu dzwonią.\nMnie nie dzwoni żaden dzwon.\nBo takiemu pijakowi\njakie życie, taki zgon.\nBo takiemu pijakowi\njakie życie, taki zgon.\nW piwnicy mnie pochowajcie.\nW piwnicy mi kopcie grób.\nA głowę mi obracajcie\ntam, gdzie jest od beczki szpunt.\nA głowę mi obracajcie\ntam, gdzie jest od beczki szpunt.\nKsiędza do mnie nie wołajcie,\nniech nie robi zbędnych szop.\nTylko ty mi, przyjacielu\nspirytusem głowę skrop.\nTylko ty mi, przyjacielu\nspirytusem głowę skrop.\nW jedna rękę kielich dajcie,\nW drugą rękę wina dzban,\nI nade mną zaśpiewajcie:\nUmarł pijak, ale pan.\nI nade mną zaśpiewajcie:\nUmarł pijak, ale pan."
     },
     {
-      "id": "ss-032",
+      "id": "ss-033",
       "title": "Krajka",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Chorałem dzwonków dzień rozkwita,\njeszcze od rosy rzęsy mokre.\nWe mgle turkocze pierwsza bryka,\nsłońce wyrusza na włóczęgę.\nDrogą pylistą drogą polną,\njak kolorowa panny krajka.\nLato się toczy ku stodołom,\nbędziemy tańczyć walca...\nA ja mam swoją gitarę,\nspodnie wytarte i buty stare.\nWiatry niosą mnie (na skrzydłach).\nZmoknięte świerszcze stroją skrzypce.\nŻuraw się wsparł o cembrowinę.\nWiele nanosi wody jeszcze,\nwielu się ludzi z niej napije.\nDrogą pylistą drogą polną,\njak kolorowa panny krajka.\nLato się toczy ku stodołom,\nbędziemy tańczyć walca...\nA ja mam swoją gitarę,\nspodnie wytarte i buty stare.\nWiatry niosą mnie (na skrzydłach)."
     },
     {
-      "id": "ss-033",
+      "id": "ss-034",
       "title": "Lilijka biała u czoła",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Lilijka biała u czoła,\nbroń wyzwoleńcza u boku.\nGdy nas ojczyzna zawoła,\ndzielnie przyspieszymy kroku.\nPod komendanta rozkazem,\npod jego ojcowską ręką.\nSkruszymy wroga żelazem,\nw boju z harcerską piosenką.\nGdy nas ktokolwiek zapyta,\nktóryż, ach któryż to hufiec?\nTo my mu odpowiadamy:\nPoznań - Jeżyce to hufiec!"
     },
     {
-      "id": "ss-034",
+      "id": "ss-035",
       "title": "Morze, nasze morze",
       "author": "sł. Adam Kowalski | muz. Adam Kowalski",
       "lyrics": "Chociaż każdy z nas jest młody,\nlecz go starym wilkiem zwą.\nMy strażnicy Wielkiej Wody,\nmarynarze polscy to.\nMorze, nasze morze!\nWiernie ciebie będziem strzec.\nMamy rozkaz cię utrzymać,\nalbo na dnie, na dnie twoim lec,\nalbo na dnie z honorem lec.\nŻadna siła, żadna burza\nnie odbierze Gdyni nam.\nWłasna flota, choć nie duża,\nstrzeże czujnie portu bram.\nMorze, nasze morze!\nWiernie ciebie będziem strzec.\nMamy rozkaz cię utrzymać,\nalbo na dnie, na dnie twoim lec,\nalbo na dnie z honorem lec."
     },
     {
-      "id": "ss-035",
+      "id": "ss-036",
       "title": "Nad Brazylią",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Nad Brazylią zapada już zmrok.\nSłońce zaszło i księżyc już lśni.\nA pampasy wciąż nucą tę pieśń.\nEl bajo, el. bajo, el bajo.\nPa, pa, pa, solo bajo.\nNiesie wiatr poprzez kawowe pola.\nDu, du, du solo bajo.\nW ognistym rytmie\nte dwa słowa brzmią: El bajo.\nNiebo całe jaśnieje od gwiazd.\nI księżyca czerwony lśni blask.\nChłopców chór śpiewa piosenkę tę:\nEl bajo, el. bajo, el bajo.\nPa, pa, pa, solo bajo.\nNiesie wiatr poprzez kawowe pola.\nDu, du, du solo bajo.\nW ognistym rytmie\nte dwa słowa brzmią: El bajo."
     },
     {
-      "id": "ss-036",
+      "id": "ss-037",
       "title": "Na szlakach \"Kormorana”",
       "author": "sł. Jerzy Krzywoszewski | muz. Jerzy Krzywoszewski",
       "lyrics": "Popłyniemy sobie w dal błękitną,\nby usłyszeć rechot żab,\nsrebrną pianą fale nam zakwitną,\ntwarze nam owieje wiatr!\nJak to dobrze tak z rozwianym włosem\nsrebrną drogą w słońce gnać,\nno i śpiewać, śpiewać pełnym głosem,\naby światu dać znać.\nCzuwaj!\nNa szlakach „Kormorana” - Czuwaj!\nCzuwaj! - echo odpowie ci.\nPuszcza twój okrzyk w dal poniesie:\nCzuwaj! - w błękitach jezior drży.\nCzy to w słoneczny dzień,\nczy gdy noc rzuci cień,\nczy o świcie, gdy mija już strach.\nCzuwaj!\nCzuwaj! Na szlakach „Kormorana” - Czuwaj!\nCzuwaj! Harcerska straż!\nNa wędrówkę, hen, pójdziemy borem,\nby usłyszeć ptaków gwar.\nPowrócimy nocą lub wieczorem,\ngdy już słońca zginie żar.\nI pójdziemy tak przez las pod rękę,\npoprzez wrzosy, poprzez mchy\ni będziemy śpiewać tę piosenkę,\nnasza młodość i my:\nCzuwaj!\nNa szlakach „Kormorana” - Czuwaj!\nCzuwaj! - echo odpowie ci.\nPuszcza twój okrzyk w dal poniesie:\nCzuwaj! - w błękitach jezior drży.\nCzy to w słoneczny dzień,\nczy gdy noc rzuci cień,\nczy o świcie, gdy mija już strach.\nCzuwaj!\nCzuwaj! Na szlakach „Kormorana” - Czuwaj!\nCzuwaj! Harcerska straż!\nA gdy noc obsypie świat gwiazdami\ni znużony uśnie dzień,\nsrebrny księżyc przejdzie jeziorami,\nna namioty spłynie sen.\nJeszcze chwilę w ciszy gdzieś uparcie\nkomar będzie cicho grać.\nMały chłopiec stanie dziś na warcie,\nbyś spokojnie mógł spać.\nCzuwaj!\nNa szlakach „Kormorana” - Czuwaj!\nCzuwaj! - echo odpowie ci.\nPuszcza twój okrzyk w dal poniesie:\nCzuwaj! - w błękitach jezior drży.\nCzy to w słoneczny dzień,\nczy gdy noc rzuci cień,\nczy o świcie, gdy mija już strach.\nCzuwaj!\nCzuwaj! Na szlakach „Kormorana” - Czuwaj!\nCzuwaj! Harcerska straż!"
     },
     {
-      "id": "ss-037",
+      "id": "ss-038",
       "title": "Nie masz jak harcerze",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Nie masz jak harcerze,\nNajmorowsza w świecie brać.\nZawsze jest szczęśliwa\nI na humor wiarę stać.\nHarcerze, harcerki, namioty, saperki,\nTo wymarzony dla nas świat.\nWeź mundur, chodź z nami, pójdziemy parami,\nKto druhem ten nasz brat.\nChociaż błoto po kolana,\nIdziem w głuchą ciemną noc.\nNad harcerza nie masz pana,\nW jego żyłach taka moc.\nHarcerze, harcerki, namioty, saperki,\nTo wymarzony dla nas świat.\nWeź mundur, chodź z nami, pójdziemy parami,\nKto druhem ten nasz brat."
     },
     {
-      "id": "ss-038",
+      "id": "ss-039",
       "title": "Nie starzejemy się",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Kiedy nadejdzie czas wabi nas ognia blask\nna polanie gdzie króluje zły.\nGwiezdny pył w ogniu tym łzy wyciśnie nam dym,\ntańczą iskry z gwiazdami a my.\nŚpiewajmy wszyscy w ten radosny czas.\nŚpiewajmy razem ilu jest tu nas.\nChoć lata młode szybko płyną wiemy, że\nNie starzejemy się.\nW lesie gdzie licho śpi ma przygoda swe drzwi.\nChodźmy tam gdzie na ścianie lasu lśnią\noczy sów, wilcze kły, rykiem powietrze drży.\nTylko gwiazdy przyjazne dziś są.\nŚpiewajmy wszyscy w ten radosny czas.\nŚpiewajmy razem ilu jest tu nas.\nChoć lata młode szybko płyną wiemy, że\nNie starzejemy się.\nDorzuć do ognia drew w górę niech płynie śpiew.\nWiatr poniesie go w wilgotny świat.\nKażdy z nas o tym wie znowu spotkamy się,\na połączy nas bieszczadzki trakt.\nŚpiewajmy wszyscy w ten radosny czas.\nŚpiewajmy razem ilu jest tu nas.\nChoć lata młode szybko płyną wiemy, że\nNie starzejemy się."
     },
     {
-      "id": "ss-039",
+      "id": "ss-040",
       "title": "Obozowe tango",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Obozowe tango śpiewam dla Ciebie.\nWiatr je niesie, las kołysze\ndo snu dziewczę me.\nŚpij, moja kochana i czekaj na mnie.\nMoże, gdy się obóz skończy\nznów spotkamy się.\nI choć nas dzieli\nmoże tysiące wiosek i mil.\nNie zapominaj razem spędzonych chwil.\nTę leśną serenadę\nśpiewam dla ciebie.\nObozowe tango, które znów połączy nas.\nCzy pamiętasz miła, jak przy ognisku\nw ciemnym lesie, na polanie\nspotkaliśmy się.\nWiatr nam szumiał cicho, byłaś tak blisko.\nSerca nasze z żarem iskier\npołączyły się.\nI choć nas dzieli\nmoże tysiące wiosek i mil.\nNie zapominaj razem spędzonych chwil.\nTę leśną serenadę\nśpiewam dla ciebie.\nObozowe tango, które znów połączy nas."
     },
     {
-      "id": "ss-040",
+      "id": "ss-041",
       "title": "Paloma",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Gdy wieczór zapada i ciemno się robi dokoła,\nja biorę gitarę i śpiewam piosenkę Paloma.\nPalula, Paloma, jak cudnie melodia ta płynie.\nPaloma, Paloma, gdy śpiewam o mojej dziewczynie.\nGdy pierwszy raz ciebie ujrzałem, ty moja dziewczyno!\nTo zaraz wiedziałem, że będziesz ty moją jedyną!\nPalula, Paloma, jak cudnie melodia ta płynie.\nPaloma, Paloma, gdy śpiewam o mojej dziewczynie.\nPiosenkę Paloma śpiewają już wszyscy żeglarze.\nPiosenka Paloma ci drogę do portu pokaże.\nPalula, Paloma, jak cudnie melodia ta płynie.\nPaloma, Paloma, gdy śpiewam o mojej dziewczynie.\nBo oczy masz piękne, jak księżyc, jak gwiazdy na niebie!\nGdy patrzę w Twe oczy, to zawsze bym śpiewał dla Ciebie!\nPalula, Paloma, jak cudnie melodia ta płynie.\nPaloma, Paloma, gdy śpiewam o mojej dziewczynie.\nPrzy blasku księżyca, szedł chłopak z dziewczyną daleko.\nI w sercach i w piersiach gorącą miłością ich piekło.\nPalula, Paloma, jak cudnie melodia ta płynie.\nPaloma, Paloma, gdy śpiewam o mojej dziewczynie.\nTe dźwięki kojące, płyną po łące szeroko.\nMa miłość w mym sercu wyryta na zawsze głęboko!\nPalula, Paloma, jak cudnie melodia ta płynie.\nPaloma, Paloma, gdy śpiewam o mojej dziewczynie."
     },
     {
-      "id": "ss-041",
+      "id": "ss-042",
       "title": "Pieniążki",
       "author": "sł. Monika Boras | muz. ???",
       "lyrics": "Pieniążki, kto ma, ten jedzie na rowerze.\nA kto pieniążków nie ma, ten palcem po papierze.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten jeździ autobusem.\nA kto pieniążków nie ma, zasuwa za nim kłusem.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten lata samolotem.\nA kto pieniążków nie ma, ten idzie na piechotę,\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, na małpy w ZOO zerka.\nA kto pieniążków nie ma, ten zerka do lusterka,\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten pije drogie wódki.\nA kto pieniążków nie ma, ten pije piwo z budki.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, przykrywa się pierzynką.\nA kto pieniążków nie ma, przykrywa się dziewczynką.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten jedzie do Bombaju.\nA kto pieniążków nie ma, pozostać musi w kraju.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten zjada czekoladę.\nA kto pieniążków nie ma, ten wpieprza marmoladę.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten jeździ na obozy.\nA kto pieniążków nie ma, ten w polu pasie kozy.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten jedzie do Krynicy.\nA kto pieniążków nie ma, ten głową do miednicy.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten jedzie do Wieliczki.\nA kto pieniążków nie ma, ten palcem do solniczki.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten jedzie za granicę.\nA kto pieniążków nie ma, ten zwiedza okolice.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten pójdzie dziś do kina.\nA kto pieniążków nie ma, ten stoi jak drabina.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten zjada mandarynkę.\nA kto pieniążków nie ma, przełyka tylko ślinkę.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten nosi garnitury.\nA kto pieniążków nie ma, ceruje w swetrze dziury.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, ten kupi sobie Fiata.\nA kto pieniążków nie ma, na konie strzela z bata.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart.\nPieniążki kto ma, wiadomo kto to taki.\nA kto pieniążków nie ma, to reszta my biedaki.\nA nam wszystko jedno, my mamy cały świat.\nTurysta bez pieniędzy, jest więcej wart."
     },
     {
-      "id": "ss-042",
+      "id": "ss-043",
       "title": "Pieśń pożegnalna",
       "author": "sł. Robert Burns | tłum. Jerzy Litwiniuk | muz. Robert Burns",
       "lyrics": "Ogniska już dogasa blask,\nbraterski splećmy krąg.\nW wieczornej ciszy, w świetle gwiazd -\nostatni uścisk rąk.\nKto raz przyjaźni poznał moc,\nnie będzie trwonił słów.\nPrzy innym ogniu w inną noc,\ndo zobaczenia znów.\nKto raz przyjaźni poznał moc,\nnie będzie trwonił słów.\nPrzy innym ogniu w inną noc,\ndo zobaczenia znów.\nNie zgaśnie tej przyjaźni żar,\nCo połączyła nas.\nNie pozwolimy, by ją starł\nnieubłagany czas.\nPrzed nami ognisk nowych moc\ni moc młodzieńczych snów.\nPrzy innym ogniu w inną noc,\ndo zobaczenia znów.\nPrzed nami ognisk nowych moc\ni moc młodzieńczych snów.\nPrzy innym ogniu w inną noc,\ndo zobaczenia znów."
     },
     {
-      "id": "ss-043",
+      "id": "ss-044",
       "title": "Piosenka instruktorska",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Tam w lesie nad jeziorem\nwśród wysokich smukłych drzew\nWesoły ogień płonie i\necho niesie śpiew\nNajmilej nam się gwarzy\nw tę letnią, jasną noc\nMłodzi, starzy z ognia\nczerpią swoją moc.\nPłyną pieśni w letnią noc\nTam młodzi, starzy\nz ognia czerpią moc.\nPłyną pieśni w letnią noc\nTam młodzi, starzy\nz ognia czerpią moc.\nIdziemy prostą drogą,\nby o nowy walczyć ład,\nO nowe lepsze życie,\no nowy lepszy świat.\nIdziemy ramię w ramię\nw ten letni jasny dzień,\nA nad nami instruktorska\npłynie pieśń.\nRamię w ramię! Jasny dzień\nNiech nam harcerska\nniesie nasza pieśń.\nRamię w ramię! Jasny dzień\nNiech nam harcerska\nniesie nasza pieśń.\nPodajmy sobie dłonie\ni mocny zwiążmy krąg,\nNiech iskra twórczej pracy\nprzenika z rąk do rąk!\nRomantyzm naszych marzeń\nw powszedni wplećmy dzień,\nChodźmy dalej, chodźmy\nwyżej, ponad cień!\nInstruktorski zwiążmy krąg,\nNiech przyjaźń krzepi siłę naszych rąk.\nInstruktorski zwiążmy krąg,\nNiech przyjaźń krzepi siłę naszych rąk."
     },
     {
-      "id": "ss-044",
+      "id": "ss-045",
       "title": "Płonie ognisko i szumią knieje",
       "author": "sł. Jerzy Braun | muz. Jerzy Braun",
       "lyrics": "Płonie ognisko i szumią knieje.\nDrużynowy jest wśród nas.\nOpowiada starodawne dzieje.\nBohaterski wskrzesza czas.\nO rycerstwie spod kresowych stanic.\nO obrońcach naszych polskich granic.\nA ponad nami wiatr szumny wieje\ni dębowy huczy las. (2x)\nPłonie ogień jak serca gorący,\nRzuca w niebo iskry gwiazd.\nJedna przeszłość i przyszłość nas łączy.\nSzumi w okól senny las.\nW blasku iskier jawi się historia.\nTyle zdarzeń miało barwę ognia.\nPrzy ognisku zasiadły wspomnienia.\nDziejów kraju uczą nas. (2x)\nJuż do odwrotu głos trąbki wzywa\nalarmując ze wszech stron.\nStaje wiara w ordynku szczęśliwa.\nSerca biją w zgodny ton.\nKażda twarz się uniesieniem płoni.\nKażdy laskę krzepko dzierży w dłoni.\nA z młodzieńczej się piersi wyrywa\npieśń potężna, pieśń jak dzwon. (2x)\nGaśnie ognisko i szumią drzewa,\nSpojrzyj weń ostatni raz,\nNiech ci w duszy radośnie zaśpiewa,\nŻe na zawsze łączą nas\nWspólne troski i radości życia\nSerc harcerskich zjednoczone bicia\nI ta przyjaźń najszczersza na świecie,\nKtórą los połączył nas. (2x)"
     },
     {
-      "id": "ss-045",
+      "id": "ss-046",
       "title": "Płonie ognisko w lesie",
       "author": "sł. ??? | muz. G. Ferrari",
       "lyrics": "Płonie ognisko w lesie,\nwiatr smętną piosnkę niesie.\nPrzy ogniu zaś drużyna\ngawędę rozpoczyna.\nCzuj, czuj, czuwaj, czuj, czuj, czuwaj,\nrozlega się dokoła.\nCzuj, czuj, czuwaj, czuj, czuj, czuwaj,\nnajstarszy druh zawołał.\nPrzestańcie się już bawić\ni czas swój marnotrawić.\nNiech każdy z was się szczerze\ndo pracy swej zabierze.\nTak, tak, tak, tak, tak, tak, tak, tak,\nrozlega się dokoła.\nTak, tak, tak, tak, tak, tak, tak, tak,\nnajstarszy druh zawołał.\nWiatr w lesie cicho gwarzy\nśpią wszyscy oprócz straży.\nA ponad śpiących głowy\nrozlega się krzyk sowy.\nPuhu, puhu, puhu, puhu,\nwiatr w lesie cicho gwarzy.\nPuhu, puhu, puhu, puhu,\nśpią wszyscy oprócz straży."
     },
     {
-      "id": "ss-046",
+      "id": "ss-047",
       "title": "Pod żaglami Zawiszy",
       "author": "sł. Marusia Burakówna | muz. Marusia Burakówna | wyk. Stare Sęki",
       "lyrics": "Pod żaglami Zawiszy,\nżycie płynie jak w bajce.\nCzy to w sztormie czy w ciszy,\nczy w noc ciemną, dzień jasny.\nBiałe żagle na masztach,\njest to widok mocarny.\nW sercu radość i siła,\nto Zawisza nasz Czarny.\nChociaż grot ma dwa refy,\nfala pokład zalewa.\nTo załoga Zawiszy\nczuje wtedy, że pływa.\nWięc popłyńmy raz jeszcze,\nw tę dal siną bez końca,\naby użyć swobody,\nwiatru, morza i słońca."
     },
     {
-      "id": "ss-047",
+      "id": "ss-048",
       "title": "Pożegnania",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Tak niedawno żeśmy się spotkali,\na już pożegnania nadszedł czas.\nTyleśmy ze sobą przeżywali,\na dziś już wspomnienia łączą nas.\nI choć w życiu przyjdą chwile smutne,\ni choć przyjdą w życiu chwile złe.\nMy wspominać was będziemy mile\npozdrowienia wam przysyłać swe.\nMy dziś z piosenką pożegnamy was.\nNiech ta piosenka stale łączy nas.\nGdy usłyszycie tej melodii ton,\nniech w sercach waszych radość budzi on.\nŻycie daje nam radości tyle,\ntyle szczęścia i cudownych chwil.\nTrzeba wykorzystać każdą chwilę\ni zapomnieć, że istnieją łzy.\nI choć smutek, żal ci serce targa,\nw oku twym niech nie zabłyśnie łza.\nBo nikt nie zrozumie , co to skarga,\ntrzeba śmiać się, chociaż serce łka.\nMy dziś z piosenką pożegnamy was.\nNiech ta piosenka stale łączy nas.\nGdy usłyszycie tej melodii ton,\nniech w sercach waszych radość budzi on."
     },
     {
-      "id": "ss-048",
+      "id": "ss-049",
       "title": "Puszcza",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Puszcza, puszcza – kraina baśni\ni wymarzonych snów.\nNiech nad nami chylą się drzewa,\naby zanucić znów.\nHej, ha! Szumi cały bór,\na my za nim wtór\nchylimy kornie głowy.\nNiech do taktu huczą nam sowy\ni cały leśny dwór.\nDębie stary niech twe konary\nzawsze się ku nam gną.\nDzieci twoje zawsze ci wierne\notocz opieką swą.\nHej, ha! Życia trud i znój,\nŚwięty symbol twój\nchylimy kornie głowy.\nNiech do taktu huczą nam sowy\ni cały leśny dwór."
     },
     {
-      "id": "ss-049",
+      "id": "ss-050",
       "title": "Raduje się serce",
       "author": "sł. ??? | muz. G. Ferrari",
       "lyrics": "Raduje się serce, raduje się dusza,\nGdy nasza drużyna na wycieczkę rusza.\nOj da, oj da dana, drużyno kochana,\nNie masz to jak nasza, nie oj nie!\nGdy maszerujemy czwórkami w szeregu,\nTo nasz drużynowy idzie gdzieś na brzegu.\nOj da, oj da dana, drużyno kochana,\nNie masz to jak nasza, nie oj nie!\nZa to zastępowi nieźle się sprawują,\nbo za czterech jedzą, za ośmiu gardłują.\nOj da, oj da dana, drużyno kochana,\nNie masz to jak nasza, nie oj nie!\nZa to szeregowcy, chłopcy jak należy,\nnie masz jak to w naszej drużynie harcerzy.\nOj da, oj da dana, drużyno kochana,\nNie masz to jak nasza, nie oj nie!"
     },
     {
-      "id": "ss-050",
+      "id": "ss-051",
       "title": "Rozszumiały się wierzby płaczące",
       "author": "sł. Roman Ślęzak | muz. V.Agapkin",
       "lyrics": "Rozszumiały się wierzby płaczące.\nRozpłakała się dziewczyna w głos.\nOd łez oczy podniosła błyszczące.\nNa żołnierski, na twardy życia los.\nNie szumcie, wierzby, nam\nżalu, co serce rwie.\nNie płacz, dziewczyno ma,\nbo w partyzantce nie jest źle.\nDo tańca grają nam\ngranaty, visów szczęk.\nŚmierć kosi niby łan,\nlecz my nie znamy, co to lęk.\nBłoto, deszcz czy słoneczna spiekota,\nZawsze słychać miarowy, równy krok.\nMaszeruje ta leśna piechota,\nna ustach śpiew, spokojna twarz, pogodny wzrok.\nNie szumcie, wierzby, nam\nżalu, co serce rwie.\nNie płacz, dziewczyno ma,\nbo w partyzantce nie jest źle.\nDo tańca grają nam\ngranaty, visów szczęk.\nŚmierć kosi niby łan,\nlecz my nie znamy, co to lęk.\nI choć droga się nasza nie kończy,\nchoć nie wiemy, gdzie wędrówki kres.\nAle pewni jesteśmy zwycięstwa,\nbo przelano już tyle krwi i łez."
     },
     {
-      "id": "ss-051",
+      "id": "ss-052",
       "title": "Rzeki to idące drogi",
       "author": "sł. M. Dutkiewicz | muz. Adam Drąg",
       "lyrics": "Wieczorem, późnym wieczorem\nPanny wychodzą nad wodę,\nNad rzeką pochylają twarze,\nCoś do niej szepczą, o czymś marzą.\nRzeki to idące drogi,\nA łodzie - wędrowcy tych dróg.\nDwa razy w tej samej wodzie\nNie przejrzy się człowiek ni duch.\nTrawy się wodzie kłaniają\nOdbicia swe potrącając\nI wiatrem, miękko kołysane\nW jego gadanie, zasłuchane.\nRzeki to idące drogi,\nA łodzie - wędrowcy tych dróg.\nDwa razy w tej samej wodzie\nNie przejrzy się człowiek ni duch.\nNoc pachnie miodem i miętą\nA wianki płyną stadami,\nPłyną, od zmroku aż do świtu,\nPłyną tak znikąd, hen do nikąd.\nRzeki to idące drogi,\nA łodzie - wędrowcy tych dróg.\nDwa razy w tej samej wodzie\nNie przejrzy się człowiek ni duch."
     },
     {
-      "id": "ss-052",
+      "id": "ss-053",
       "title": "Sen o Poznaniu",
       "author": "sł. Grzegorz Grześkowiak | muz. Arnold Dąbrowski | wyk. Stare Sęki",
       "lyrics": "Pośród szarych dni niewoli mej\nprzyśnił mi się jakiś dziwny sen.\nSen jak bajka cudny,\njak tęczowe mgły.\nTo sen o Poznaniu,\ndrogim mieście mym. (2x)\nTam, gdzie Warta toczy wody swe,\ngóra Przemysława wznosi się.\nGdzie kolebkę swoją\nsławił polski ród,\nleży stary Poznań,\nnadwarciański gród. (2x)\nOd Katedry, gdzie śpi Chrobry król,\nAż do samych ławicowych pól.\nUkochanych ulic\njasny widzę blask,\nŚródkę, Stary Rynek\ni Wolności Plac. (2x)\nNad Ratuszem złote słońce lśni.\nO Poznaniu! Jakżeś drogi mi.\nKocham twe ulice\ni zieleni wiew,\ni w Sołackim Parku\nmiły ptaków śpiew. (2x)"
     },
     {
-      "id": "ss-053",
+      "id": "ss-054",
       "title": "Słoneczko",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Słoneczko późno dzisiaj wstało,\ni w takim bardzo złym humorze.\nI świecić też mu się nie chciało,\nbo mówi, że zimno na dworze.\nLecz gdy piosenkę usłyszało,\nto się tak bardzo ucieszyło,\nZza wielkiej chmury zaraz wyszło\ni nam radośnie zaświeciło.\nSłoneczko nasze, rozchmurz buzię,\nbo nie do twarzy ci w tej chmurze.\nSłoneczko nasze, rozchmurz się,\nmaszerować z tobą będzie lżej. Oj!\nSłoneczko nasze rozchmurz pyska,\nbo nie do twarzy ci w chmurzyskach.\nSłoneczko nasze, rozchmurz się,\nmaszerować z tobą będzie lżej!\nA kiedy ktoś z naszej gromady\na wszystko dąsa się i chmurzy,\nmożecie go ze słonkiem równać\ni tę piosenkę mu powtórzyć.\nA zaraz mu się zmieni mina\ni uśmiech jego twarz rozjaśni.\nNawet w wesołka się przemieni\ni zaraz wszystkim będzie raźniej.\nSłoneczko nasze, rozchmurz buzię,\nbo nie do twarzy ci w tej chmurze.\nSłoneczko nasze, rozchmurz się,\nmaszerować z tobą będzie lżej. Oj!\nSłoneczko nasze rozchmurz pyska,\nbo nie do twarzy ci w chmurzyskach.\nSłoneczko nasze, rozchmurz się,\nmaszerować z tobą będzie lżej!"
     },
     {
-      "id": "ss-054",
+      "id": "ss-055",
       "title": "Sowa",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Spojrzałem kiedyś w oczy sowy.\nUjrzałem mnóstwo w nich mądrości.\nUjrzałem wzory, logarytmy.\nI mam już tego dość.\nI nagle zapragnąłem kochać,\njak tylko kocha się w młodości.\nTak jak najczulej jak najprościej,\nale ze wszystkich sił,\nze wszystkich sił.\nAle z miłością\nnie taka prosta rzecz.\nO nie, nie, nie!\nGdy lat niewiele\na w oczach pełno łez,\nach pełno łez.\nSpojrzałem kiedyś w oczy swej kochanej.\nChciałem jej usta ucałować.\nLecz ona rzekła - nie kochany,\nlepiej uśmiechnij się .\nUśmiech jest częścią pocałunku,\nnajwiększym skarbem tego świata.\nW uśmiechu szuka się ratunku\nnawet gdy płyną łzy,\nogromne łzy.\nAle z miłością\nnie taka prosta rzecz.\nO nie, nie, nie!\nGdy lat niewiele\na w oczach pełno łez,\nach pełno łez."
     },
     {
-      "id": "ss-055",
+      "id": "ss-056",
       "title": "Stokrotka",
       "author": "sł. Jan Chęcińsk | muz. Karol Eckert",
       "lyrics": "Gdzie strumyk płynie z wolna,\nRozsiewa zioła maj.\nStokrotka rosła polna,\nA nad nią szumiał gaj.\nStokrotka rosła polna,\nA nad nią szumiał gaj.\nW tym gaju tak ponuro,\nŻe aż przeraża mnie.\nPtaszęta za wysoko,\nA mnie samotnej źle.\nPtaszęta za wysoko,\nA mnie samotnej źle.\nWtem harcerz idzie z wolna,\n„Stokrotko witam cię,\nTwój urok mnie zachwyca,\nCzy chcesz być mą czy nie?\"\n„Twój urok mnie zachwyca,\nCzy chcesz być mą czy nie?\"\nMa miłość jest głęboka,\ngłęboko w sercu skryta.\nI nikt jej nie odgadnie,\ni nikt jej nie odczyta.\nI nikt jej nie odgadnie,\ni nikt jej nie odczyta.\nGdzie strumyk zdąża zwolna,\nrozsiewa zioła maj.\nStokrotka znikła polna,\nz harcerzem poszła w gaj.\nStokrotka znikła polna,\nz harcerzem poszła w gaj.\nTak idą, idą, idą,\nAż zaszli w ciemny las,\nA harcerz taki gapa,\nŻe aż w pokrzywy wlazł.\nA harcerz taki gapa,\nŻe aż w pokrzywy wlazł.\nPo pas, po pas.\nA ona, ona, ona.\nCóż biedna robić ma?\nNad druhem pochylona,\na w oku błyszczy łza.\nNad druhem pochylona,\na w oku błyszczy łza."
     },
     {
-      "id": "ss-056",
+      "id": "ss-057",
       "title": "Sza",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Sza dlaczego tak się stało\nSza dlaczego tyś zdradziłaś mnie\nJa ci tyle fundowałem\nza złoty trzy i groszy sześć\nZranione serce\nZ rozpaczy dinda\nCzemuś odeszłaś o Rosalinda\nTy babski grzdylu\nw ramionach twoich było tylu\na ty masz serce tam\ngdzie wstydzę się powiedzieć sam\nplum, plum\nDlaczego Icek ma pierwszeństwo,\nOn nie fundował Tobie nawet kwas\nZraniłaś duszę mą\nWięc odejść muszę stąd\nLecz zaśpiewam jeszcze raz\nZranione serce\nZ rozpaczy dinda\nCzemuś odeszłaś o Rosalinda\nTy babski grzdylu\nw ramionach twoich było tylu\na ty masz serce tam\ngdzie wstydzę się powiedzieć sam\nplum, plum"
     },
     {
-      "id": "ss-057",
+      "id": "ss-058",
       "title": "Tokaj",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Co wieczora tokaj piłem\nmoja ty, miła ty dzieweczko ma.\nAż do rana się bawiłem\nmoja ty, miła ty dzieweczko ma.\nI choć w głowie tęgo zaszumiało,\nserce się do ciebie rwało,\nmoja ty, miła ty dzieweczko ma.\nDzisiaj znowu tokaj piłem\nmoja ty, miła ty dzieweczko ma.\nAż do rana się bawiłem\nmoja ty, miła ty dzieweczko ma.\nChoć się głowa, jak len w polu chwieje,\ndo śniadania wytrzeźwieję,\nmoja ty, miła ty dzieweczko ma.\nPotem przyjdę ja do ciebie\nmoja ty, miła ty dzieweczko ma.\nA ty przyjmiesz mnie do siebie\nmoja ty, miła ty dzieweczko ma.\nI choć z ust mych zapachnie ci wino,\npocałujesz mnie dziewczyno,\nmoja ty, miłą ty dzieweczko ma."
     },
     {
-      "id": "ss-058",
+      "id": "ss-059",
       "title": "Upływa szybko życie",
       "author": "sł. ks. Franciszek Leśniak | muz. Stefan Surzyński",
       "lyrics": "Upływa szybko życie.\nJak potok płynie czas.\nZa dzień, za rok, za chwilę\nrazem nie będzie nas.\nZa dzień, za rok, za chwilę\nrazem nie będzie nas.\nI nasze młode lata\npopłyną szybko w dal.\nA w sercu pozostanie\ntęsknota, smutek, żal.\nA w sercu pozostanie\ntęsknota, smutek, żal.\nWięc póki młode lata,\npóki wiosenne dni.\nNiechże przynajmniej teraz\nnie płyną gorzkie łzy.\nNiechże przynajmniej teraz\nnie płyną gorzkie łzy.\nChoć pamięć o nas zginie\njuż za niedługi czas.\nNiech piosnka w dal popłynie\npóki jesteśmy wraz.\nNiech piosnka w dal popłynie\npóki jesteśmy wraz.\nA jeśli losów koło\nzłączy zerwaną nić.\nBędziemy znów pospołu\nśpiewać, marzyć, śnić.\nBędziemy znów pospołu\nśpiewać, marzyć, śnić.\nWięc kiedy dziś stajemy\njuż u rozstaju dróg.\nIdącym w świat z otuchą,\nniech błogosławi Bóg.\nIdącym w świat z otuchą,\nniech błogosławi Bóg."
     },
     {
-      "id": "ss-059",
+      "id": "ss-060",
       "title": "Waraha",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Już słoneczko na zachodzie,\nprzegląda się w sinej wodzie.\nRybaku, wiosła złóż\ni na brzeg wracaj już.\nWaraha, waraha, hej.\nŻegnaj moja mała łódko,\nrozstajemy się na krótko.\nZarzucę znowu sieć,\nnim ranek zacznie dnieć.\nWaraha, waraha, hej.\nJuż słoneczko na zachodzie,\nprzegląda się w sinej wodzie.\nRybaku wiosła złóż\ni na brzeg wracaj już.\nWaraha, waraha, hej."
     },
     {
-      "id": "ss-060",
+      "id": "ss-061",
       "title": "W piwnicznej izbie",
       "author": "sł. ??? | muz. ???",
       "lyrics": "W piwnicznej izbie siedzę sam\nnad kuflem pełnym piwa.\nOczyma wodzę tu i tam\na głowa mi się kiwa.\nJa nie dbam o czerwony nos,\ni o to, że wciąż tyję.\nJa biorę kufel w ręce swe\ni piję, i piję i piję.\nA gdyby ktoś mi wybór dał –\ndziewczynę, konia, trunek.\nI rzekł – wybieraj sam co chcesz.\nJa płacę za rachunek.\nNa próżno dziewczę wdzięczy się\nA koń wyciąga szyję,\nJa biorę kufel w ręce swe\ni piję, i piję i piję.\nA gdy nadejdzie Sądu czas\ni stanę o stóp Tronu.\nPokłonię ja się aż po sam pas\ni rzeknę bez pardonu:\nRozkoszy rajskich nie chcę znać,\ni wiedzieć, gdzie się kryją.\nLecz ty mnie Panie Boże wsadź,\ngdzie piją, gdzie piją, gdzie piją\n(do dna)."
     },
     {
-      "id": "ss-061",
+      "id": "ss-062",
       "title": "Wieczorem",
       "author": "sł. Mariusz Gabrych | muz. Mariusz Gabrych",
       "lyrics": "Wieczorem, wieczorem\nGdy ogniska płoną już.\nWieczorem, wieczorem\nPłoną ognie naszych dusz...\nBo wszyscy harcerze\nto jedna rodzina\nStarszy czy młodszy,\nchłopak czy dziewczyna\nBo wszyscy harcerze\nto jedna rodzina\nStarszy czy młodszy,\nchłopak czy dziewczyna\nHej, hej czuj-czuwaj\nHej, hej czuj-czuwaj\nWieczorem, wieczorem\nGdy na warcie stoisz ty\nPrzy blasku księżyca\nWspominamy nasze sny\nBo wszyscy harcerze\nto jedna rodzina\nStarszy czy młodszy,\nchłopak czy dziewczyna\nBo wszyscy harcerze\nto jedna rodzina\nStarszy czy młodszy,\nchłopak czy dziewczyna\nHej, hej czuj-czuwaj\nHej, hej czuj-czuwaj\nWieczorem, wieczorem\nzłączy się nasz wspólny krąg\nprzyjaciół harcerzy\npowiązanych węzłem rąk.\nBo wszyscy harcerze\nto jedna rodzina\nStarszy czy młodszy,\nchłopak czy dziewczyna\nBo wszyscy harcerze\nto jedna rodzina\nStarszy czy młodszy,\nchłopak czy dziewczyna\nHej, hej czuj-czuwaj\nHej, hej czuj-czuwaj"
     },
     {
-      "id": "ss-062",
+      "id": "ss-063",
       "title": "Wszystko co nasze Polsce oddamy",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Wszystko co nasze Polsce oddamy,\nw niej tylko życie, więc idziem żyć,\nświty się bielą, otwórzmy bramy.\nRozkaz wydany: Wstań! W słońce idź!\nRamię pręż, słabość krusz,\nducha tęż ojczyźnie miłej służ!\nNa Jej zew w bój czy w trud,\npójdzie rad harcerzy polskich ród!\nharcerzy polskich ród!\nIdziem weseli z uśmiechem na twarzy,\nCzystość i prawość to nasza broń,\nZawsze gotowi, gdy się wydarzy\nPodać bliźniemu pomocną dłoń.\nNaprzód marsz, równaj krok,\nśmiało w dal wytęż jasny wzrok,\nPolsko, wnet z kajdan, z knut,\nwyrwie Cię harcerzy polskich lód,\nharcerzy polskich lód.\nJuż płomień buchną z dymu spowicia,\nwśród gawęd mija wesoło czas,\nJeśli radości chcesz zaznać życia,\nW braterskim kole stań z nami wraz.\nZagarnij żar, dorzuć drew,\nTeraz w krąg niech raźny zabrzmi śpiew\njutro znów dzienny trud,\nlecz go rad harcerzy wita lud,\nharcerzy wita lud."
     },
     {
-      "id": "ss-063",
+      "id": "ss-064",
       "title": "Z gitarą pod ramię",
       "author": "sł. Mirosław Łebkowski, Stanisław Werner | muz. Adam Skorupka",
       "lyrics": "Przez pola, bezdroża i łąki,\nprzez lasy, dąbrowy, wśród gór\nidziemy z kompasem piosenki\npod rześki gitary wtór.\nKtoś tam w kawiarni liczy dnie,\nktoś tam wartburgiem sobie mknie\na my wędrujemy z piosenką\npod rześki gitary wtór.\nOho, ho, oho, ho,\nGwiżdże wiatr, śpiewa, ptak, szumi liść.\nOho ho, oho ho,\ngdybyś, chciał mógłbyś też z nami iść.\nWięc chlebak przez ramię i hajda\ngdzie letni posieje nas wiatr.\nWieczorem gitara nam zagra\ni biały zapachnie sad.\nJuż noc całuje nas do snu,\nza rok wrócimy znowu tu.\nPrzyjdziemy jak dzisiaj z piosenką\npod rześki gitary wtór.\nOho, ho, oho, ho,\nGwiżdże wiatr, śpiewa, ptak, szumi liść.\nOho ho, oho ho,\ngdybyś, chciał mógłbyś też z nami iść."
