@@ -419,6 +419,237 @@
     },
     {
       "id": "ss-003",
+      "tytul": "Kolęda Starych Sęków",
+      "title": "Kolęda Starych Sęków",
+      "autorzy_i_informacje": [
+        "sł. AI (Sztuczna Inteligencja)",
+        "muz. AI (Sztuczna Inteligencja)",
+        "wyk. https://suno.com"
+      ],
+      "tekst": "Za oknami cichy śnieg\nprzykrył ścieżki, dachy, drzewa,\nw domu płonie ciepły blask,\na nad stołem kolęda śpiewa.\nStare Sęki znów są tu,\nramię w ramię, jak za dawnych lat,\nŁowyń nosi w sercach nasz\nobozowy, dawny świat.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nNa wyjazdach, pośród dróg,\nprzy rozmowach długich, jasnych,\nkażdy wnosi własny śmiech,\na wspomnienia rosną w nas.\nGenia z Konradem dziś\nzapraszają — stół już czeka,\nbliscy, druhny, druhowie,\na za drzwiami noc daleka.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nW tę magiczną, dobrą noc\nniech przyjaźń trwa przez cały rok,\nStare Sęki, wspólny krąg —\nniech kolęda niesie dom.",
+      "lyrics": "Za oknami cichy śnieg\nprzykrył ścieżki, dachy, drzewa,\nw domu płonie ciepły blask,\na nad stołem kolęda śpiewa.\nStare Sęki znów są tu,\nramię w ramię, jak za dawnych lat,\nŁowyń nosi w sercach nasz\nobozowy, dawny świat.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nNa wyjazdach, pośród dróg,\nprzy rozmowach długich, jasnych,\nkażdy wnosi własny śmiech,\na wspomnienia rosną w nas.\nGenia z Konradem dziś\nzapraszają — stół już czeka,\nbliscy, druhny, druhowie,\na za drzwiami noc daleka.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nW tę magiczną, dobrą noc\nniech przyjaźń trwa przez cały rok,\nStare Sęki, wspólny krąg —\nniech kolęda niesie dom.",
+      "wersy": [
+        {
+          "typ": "zwrotka",
+          "tekst": "Za oknami cichy śnieg",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "przykrył ścieżki, dachy, drzewa,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "w domu płonie ciepły blask,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "a nad stołem kolęda śpiewa.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Stare Sęki znów są tu,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "ramię w ramię, jak za dawnych lat,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Łowyń nosi w sercach nasz",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "obozowy, dawny świat.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Niech kolęda niesie się,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech życzliwość łączy nas,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "przyjaciele, rodziny —",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech rozjaśni święta czas.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Zaśpiewajmy razem dziś,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech popłynie dobry ton,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Boże Narodzenie jest",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "bliskością serc i ciepłem rąk.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Na wyjazdach, pośród dróg,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "przy rozmowach długich, jasnych,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "każdy wnosi własny śmiech,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "a wspomnienia rosną w nas.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Genia z Konradem dziś",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "zapraszają — stół już czeka,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "bliscy, druhny, druhowie,",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "a za drzwiami noc daleka.",
+          "styl_zrodlowy": "Zwrotka2",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Niech kolęda niesie się,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech życzliwość łączy nas,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "przyjaciele, rodziny —",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech rozjaśni święta czas.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Zaśpiewajmy razem dziś,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": true
+        },
+        {
+          "typ": "refren",
+          "tekst": "niech popłynie dobry ton,",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "Boże Narodzenie jest",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "refren",
+          "tekst": "bliskością serc i ciepłem rąk.",
+          "styl_zrodlowy": "Refren",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "W tę magiczną, dobrą noc",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": true
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "niech przyjaźń trwa przez cały rok,",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "Stare Sęki, wspólny krąg —",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        },
+        {
+          "typ": "zwrotka",
+          "tekst": "niech kolęda niesie dom.",
+          "styl_zrodlowy": "Zwrotka1",
+          "odstep_przed": false
+        }
+      ],
+      "mp3": "koleda-starych-sekow.mp3"
+    },
+    {
+      "id": "ss-004",
       "tytul": "Banda",
       "title": "Banda",
       "autorzy_i_informacje": [
@@ -635,7 +866,7 @@
       ]
     },
     {
-      "id": "ss-004",
+      "id": "ss-005",
       "tytul": "Bieszczady",
       "title": "Bieszczady",
       "autorzy_i_informacje": [
@@ -888,7 +1119,7 @@
       ]
     },
     {
-      "id": "ss-005",
+      "id": "ss-006",
       "tytul": "Bieszczadzkie anioły",
       "title": "Bieszczadzkie anioły",
       "autorzy_i_informacje": [
@@ -896,8 +1127,8 @@
         "muz.K.Myszkowski",
         "wyk. Stare Dobre Małżeństwo"
       ],
-      "tekst": "Anioły są takie ciche,\nzwłaszcza te w Bieszczadach.\nGdy spotkasz takiego w górach,\nwiele z nim nie pogadasz.\nNajwyżej na ucho ci powie,\ngdy będzie w dobrym humorze,\nże skrzydła nosi w plecaku,\nnawet przy dobrej pogodzie.\nAnioły są całe zielone,\nzwłaszcza te w Bieszczadach.\nŁatwo w trawie się kryją\ni w opuszczonych sadach.\nW zielone grają ukradkiem,\nnawet karty mają zielone.\nZielone mają pojęcie,\na nawet zielony kielonek.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię dotkną\njuż jesteś ich bratem.\nAnioły są całkiem samotne,\nzwłaszcza te w Bieszczadach.\nW kapliczkach zimą drzemią,\nchoć może im nie wypada.\nCzasem taki anioł samotny\nzapomni dokąd ma lecieć.\nI wtedy całe Bieszczady\nmają szaloną uciechę.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię dotkną\njuż jesteś ich bratem.\nAnioły są wiecznie ulotne,\nzwłaszcza te w Bieszczadach.\nNas też czasami nosi,\npo ich anielskich śladach.\nOne nam przyzwalają\ni skrzydłem wskazują drogę.\nI wtedy w nas się zapala,\nwieczny bieszczadzki ogień.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię dotkną\njuż jesteś ich bratem.",
-      "lyrics": "Anioły są takie ciche,\nzwłaszcza te w Bieszczadach.\nGdy spotkasz takiego w górach,\nwiele z nim nie pogadasz.\nNajwyżej na ucho ci powie,\ngdy będzie w dobrym humorze,\nże skrzydła nosi w plecaku,\nnawet przy dobrej pogodzie.\nAnioły są całe zielone,\nzwłaszcza te w Bieszczadach.\nŁatwo w trawie się kryją\ni w opuszczonych sadach.\nW zielone grają ukradkiem,\nnawet karty mają zielone.\nZielone mają pojęcie,\na nawet zielony kielonek.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię dotkną\njuż jesteś ich bratem.\nAnioły są całkiem samotne,\nzwłaszcza te w Bieszczadach.\nW kapliczkach zimą drzemią,\nchoć może im nie wypada.\nCzasem taki anioł samotny\nzapomni dokąd ma lecieć.\nI wtedy całe Bieszczady\nmają szaloną uciechę.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię dotkną\njuż jesteś ich bratem.\nAnioły są wiecznie ulotne,\nzwłaszcza te w Bieszczadach.\nNas też czasami nosi,\npo ich anielskich śladach.\nOne nam przyzwalają\ni skrzydłem wskazują drogę.\nI wtedy w nas się zapala,\nwieczny bieszczadzki ogień.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię dotkną\njuż jesteś ich bratem.",
+      "tekst": "Anioły są takie ciche,\nzwłaszcza te w Bieszczadach.\nGdy spotkasz takiego w górach,\nwiele z nim nie pogadasz.\nNajwyżej na ucho ci powie,\ngdy będzie w dobrym humorze,\nże skrzydła nosi w plecaku,\nnawet przy dobrej pogodzie.\nAnioły są całe zielone,\nzwłaszcza te w Bieszczadach.\nŁatwo w trawie się kryją\ni w opuszczonych sadach.\nW zielone grają ukradkiem,\nnawet karty mają zielone.\nZielone mają pojęcie,\na nawet zielony kielonek.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię trącą\njuż jesteś ich bratem.\nAnioły są całkiem samotne,\nzwłaszcza te w Bieszczadach.\nW kapliczkach zimą drzemią,\nchoć może im nie wypada.\nCzasem taki anioł samotny\nzapomni dokąd ma lecieć.\nI wtedy całe Bieszczady\nmają szaloną uciechę.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię musną\njuż jesteś ich bratem.\nAnioły są wiecznie ulotne,\nzwłaszcza te w Bieszczadach.\nNas też czasami nosi,\npo ich anielskich śladach.\nOne nam przyzwalają\ni skrzydłem wskazują drogę.\nI wtedy w nas się zapala,\nwieczny bieszczadzki ogień.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię musną\njuż jesteś ich bratem.",
+      "lyrics": "Anioły są takie ciche,\nzwłaszcza te w Bieszczadach.\nGdy spotkasz takiego w górach,\nwiele z nim nie pogadasz.\nNajwyżej na ucho ci powie,\ngdy będzie w dobrym humorze,\nże skrzydła nosi w plecaku,\nnawet przy dobrej pogodzie.\nAnioły są całe zielone,\nzwłaszcza te w Bieszczadach.\nŁatwo w trawie się kryją\ni w opuszczonych sadach.\nW zielone grają ukradkiem,\nnawet karty mają zielone.\nZielone mają pojęcie,\na nawet zielony kielonek.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię trącą\njuż jesteś ich bratem.\nAnioły są całkiem samotne,\nzwłaszcza te w Bieszczadach.\nW kapliczkach zimą drzemią,\nchoć może im nie wypada.\nCzasem taki anioł samotny\nzapomni dokąd ma lecieć.\nI wtedy całe Bieszczady\nmają szaloną uciechę.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię musną\njuż jesteś ich bratem.\nAnioły są wiecznie ulotne,\nzwłaszcza te w Bieszczadach.\nNas też czasami nosi,\npo ich anielskich śladach.\nOne nam przyzwalają\ni skrzydłem wskazują drogę.\nI wtedy w nas się zapala,\nwieczny bieszczadzki ogień.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię musną\njuż jesteś ich bratem.",
       "wersy": [
         {
           "typ": "zwrotka",
@@ -1033,7 +1264,7 @@
         },
         {
           "typ": "refren",
-          "tekst": "Gdy skrzydłem cię dotkną",
+          "tekst": "Gdy skrzydłem cię trącą",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -1129,7 +1360,7 @@
         },
         {
           "typ": "refren",
-          "tekst": "Gdy skrzydłem cię dotkną",
+          "tekst": "Gdy skrzydłem cię musną",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -1225,7 +1456,7 @@
         },
         {
           "typ": "refren",
-          "tekst": "Gdy skrzydłem cię dotkną",
+          "tekst": "Gdy skrzydłem cię musną",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         },
@@ -1239,7 +1470,7 @@
       "mp3": "bieszczadzkie-anioly.mp3"
     },
     {
-      "id": "ss-006",
+      "id": "ss-007",
       "tytul": "Bratnie słowo",
       "title": "Bratnie słowo",
       "autorzy_i_informacje": [
@@ -1350,7 +1581,7 @@
       "mp3": "bratnie-slowo-sobie-dajem.mp3"
     },
     {
-      "id": "ss-007",
+      "id": "ss-008",
       "tytul": "Chachary",
       "title": "Chachary",
       "autorzy_i_informacje": [
@@ -1663,7 +1894,7 @@
       ]
     },
     {
-      "id": "ss-008",
+      "id": "ss-009",
       "tytul": "Cygańska ballada",
       "title": "Cygańska ballada",
       "autorzy_i_informacje": [
@@ -1954,7 +2185,7 @@
       "mp3": "cyganska-ballada.mp3"
     },
     {
-      "id": "ss-009",
+      "id": "ss-010",
       "tytul": "Czar ogniska",
       "title": "Czar ogniska",
       "autorzy_i_informacje": [
@@ -2111,7 +2342,7 @@
       ]
     },
     {
-      "id": "ss-010",
+      "id": "ss-011",
       "tytul": "Czarne oczy (Gdybym miał gitarę)",
       "title": "Czarne oczy (Gdybym miał gitarę)",
       "autorzy_i_informacje": [
@@ -2268,7 +2499,7 @@
       ]
     },
     {
-      "id": "ss-011",
+      "id": "ss-012",
       "tytul": "Czerwony pas",
       "title": "Czerwony pas",
       "autorzy_i_informacje": [
@@ -2641,7 +2872,7 @@
       ]
     },
     {
-      "id": "ss-012",
+      "id": "ss-013",
       "tytul": "Dalej wesoło",
       "title": "Dalej wesoło",
       "autorzy_i_informacje": [
@@ -2774,7 +3005,7 @@
       ]
     },
     {
-      "id": "ss-013",
+      "id": "ss-014",
       "tytul": "Deszcz jesienny, deszcz",
       "title": "Deszcz jesienny, deszcz",
       "autorzy_i_informacje": [
@@ -3015,7 +3246,7 @@
       ]
     },
     {
-      "id": "ss-014",
+      "id": "ss-015",
       "tytul": "Druhno daj się pocałować",
       "title": "Druhno daj się pocałować",
       "autorzy_i_informacje": [
@@ -3172,7 +3403,7 @@
       ]
     },
     {
-      "id": "ss-015",
+      "id": "ss-016",
       "tytul": "Echo",
       "title": "Echo",
       "autorzy_i_informacje": [
@@ -3323,127 +3554,6 @@
         {
           "typ": "refren",
           "tekst": "dziś wyruszamy już.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        }
-      ]
-    },
-    {
-      "id": "ss-016",
-      "tytul": "Elbajo",
-      "title": "Elbajo",
-      "autorzy_i_informacje": [
-        "sł. ???",
-        "muz. ???"
-      ],
-      "tekst": "Nad Brazylią zapada już zmrok.\nSłońce zaszło i księżyc już zgasł.\nA pampasy wciąż nucą tę pieśń:\nEl bayo, el bayo, el bayo!\nPa pa pa solo el bayo!\nNiesie wiatr poprzez kawowe pola.\nDu, du, du solo el bayo!\nW ognistym rytmie te dwa słowa brzmią:\nEl bayo!\nNiebo całe jaśnieje od gwiazd.\nI księżyca czarowny lśni blask.\nChłopców chór śpiewa piosenkę tę:\nEl bayo, el bayo, el bayo!\nPa pa pa solo el bayo!\nNiesie wiatr poprzez kawowe pola.\nDu, du, du solo el bayo!\nW ognistym rytmie te dwa słowa brzmią:\nEl bayo!",
-      "lyrics": "Nad Brazylią zapada już zmrok.\nSłońce zaszło i księżyc już zgasł.\nA pampasy wciąż nucą tę pieśń:\nEl bayo, el bayo, el bayo!\nPa pa pa solo el bayo!\nNiesie wiatr poprzez kawowe pola.\nDu, du, du solo el bayo!\nW ognistym rytmie te dwa słowa brzmią:\nEl bayo!\nNiebo całe jaśnieje od gwiazd.\nI księżyca czarowny lśni blask.\nChłopców chór śpiewa piosenkę tę:\nEl bayo, el bayo, el bayo!\nPa pa pa solo el bayo!\nNiesie wiatr poprzez kawowe pola.\nDu, du, du solo el bayo!\nW ognistym rytmie te dwa słowa brzmią:\nEl bayo!",
-      "wersy": [
-        {
-          "typ": "zwrotka",
-          "tekst": "Nad Brazylią zapada już zmrok.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Słońce zaszło i księżyc już zgasł.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "A pampasy wciąż nucą tę pieśń:",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "El bayo, el bayo, el bayo!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": true
-        },
-        {
-          "typ": "refren",
-          "tekst": "Pa pa pa solo el bayo!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Niesie wiatr poprzez kawowe pola.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Du, du, du solo el bayo!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "W ognistym rytmie te dwa słowa brzmią:",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "El bayo!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Niebo całe jaśnieje od gwiazd.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": true
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "I księżyca czarowny lśni blask.",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "zwrotka",
-          "tekst": "Chłopców chór śpiewa piosenkę tę:",
-          "styl_zrodlowy": "Zwrotka1",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "El bayo, el bayo, el bayo!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": true
-        },
-        {
-          "typ": "refren",
-          "tekst": "Pa pa pa solo el bayo!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Niesie wiatr poprzez kawowe pola.",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "Du, du, du solo el bayo!",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "W ognistym rytmie te dwa słowa brzmią:",
-          "styl_zrodlowy": "Refren",
-          "odstep_przed": false
-        },
-        {
-          "typ": "refren",
-          "tekst": "El bayo!",
           "styl_zrodlowy": "Refren",
           "odstep_przed": false
         }
@@ -5406,8 +5516,8 @@
         "sł. Regina Walczak",
         "muz. Regina Walczak"
       ],
-      "tekst": "W gęstym lesie widać cienie.\nKara kum o kara kum.\nTo na zwiady mkną jelenie.\nKara kum o kara kum.\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum o,\nkara kum o kara kum.\nNa polanie w środku lasu.\nKara kum o kara kum.\nUstawili rząd szałasów.\nKara kum o kara kum\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum o,\nkara kum o kara kum.\nRzekł raz jeleń do jelenia\nkara kum o kara kum.\nNie bój się własnego cienia.\nKara kum o kara kum.\nA gdy ujrzysz go w oddali,\npowiedz głośno hasło Kali\nKara kum o kara kum o,\nkara kum o kara kum.",
-      "lyrics": "W gęstym lesie widać cienie.\nKara kum o kara kum.\nTo na zwiady mkną jelenie.\nKara kum o kara kum.\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum o,\nkara kum o kara kum.\nNa polanie w środku lasu.\nKara kum o kara kum.\nUstawili rząd szałasów.\nKara kum o kara kum\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum o,\nkara kum o kara kum.\nRzekł raz jeleń do jelenia\nkara kum o kara kum.\nNie bój się własnego cienia.\nKara kum o kara kum.\nA gdy ujrzysz go w oddali,\npowiedz głośno hasło Kali\nKara kum o kara kum o,\nkara kum o kara kum.",
+      "tekst": "W gęstym lesie widać cienie.\nKara kum o kara kum.\nTo na zwiady mkną jelenie.\nKara kum o kara kum.\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum,\no kara kum o kara kum.\nNa polanie w środku lasu.\nKara kum o kara kum.\nUstawili rząd szałasów.\nKara kum o kara kum\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum,\no kara kum o kara kum.\nRzekł raz jeleń do jelenia\nkara kum o kara kum.\nNie bój się własnego cienia.\nKara kum o kara kum.\nA gdy ujrzysz go w oddali,\npowiedz głośno hasło Kali\nKara kum o kara kum,\no kara kum o kara kum.",
+      "lyrics": "W gęstym lesie widać cienie.\nKara kum o kara kum.\nTo na zwiady mkną jelenie.\nKara kum o kara kum.\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum,\no kara kum o kara kum.\nNa polanie w środku lasu.\nKara kum o kara kum.\nUstawili rząd szałasów.\nKara kum o kara kum\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum,\no kara kum o kara kum.\nRzekł raz jeleń do jelenia\nkara kum o kara kum.\nNie bój się własnego cienia.\nKara kum o kara kum.\nA gdy ujrzysz go w oddali,\npowiedz głośno hasło Kali\nKara kum o kara kum,\no kara kum o kara kum.",
       "wersy": [
         {
           "typ": "zwrotka",
@@ -5447,13 +5557,13 @@
         },
         {
           "typ": "zwrotka",
-          "tekst": "Kara kum o kara kum o,",
+          "tekst": "Kara kum o kara kum,",
           "styl_zrodlowy": "Zwrotka2",
           "odstep_przed": false
         },
         {
           "typ": "zwrotka",
-          "tekst": "kara kum o kara kum.",
+          "tekst": "o kara kum o kara kum.",
           "styl_zrodlowy": "Zwrotka2",
           "odstep_przed": false
         },
@@ -5495,13 +5605,13 @@
         },
         {
           "typ": "zwrotka",
-          "tekst": "Kara kum o kara kum o,",
+          "tekst": "Kara kum o kara kum,",
           "styl_zrodlowy": "Zwrotka2",
           "odstep_przed": false
         },
         {
           "typ": "zwrotka",
-          "tekst": "kara kum o kara kum.",
+          "tekst": "o kara kum o kara kum.",
           "styl_zrodlowy": "Zwrotka2",
           "odstep_przed": false
         },
@@ -5543,13 +5653,13 @@
         },
         {
           "typ": "zwrotka",
-          "tekst": "Kara kum o kara kum o,",
+          "tekst": "Kara kum o kara kum,",
           "styl_zrodlowy": "Zwrotka2",
           "odstep_przed": false
         },
         {
           "typ": "zwrotka",
-          "tekst": "kara kum o kara kum.",
+          "tekst": "o kara kum o kara kum.",
           "styl_zrodlowy": "Zwrotka2",
           "odstep_przed": false
         }
@@ -8216,27 +8326,27 @@
           "odstep_przed": false
         },
         {
-          "typ": "refren",
+          "typ": "zwrotka",
           "tekst": "W blasku iskier jawi się historia.",
-          "styl_zrodlowy": "Refren",
+          "styl_zrodlowy": "Zwrotka2",
           "odstep_przed": true
         },
         {
-          "typ": "refren",
+          "typ": "zwrotka",
           "tekst": "Tyle zdarzeń miało barwę ognia.",
-          "styl_zrodlowy": "Refren",
+          "styl_zrodlowy": "Zwrotka2",
           "odstep_przed": false
         },
         {
-          "typ": "refren",
+          "typ": "zwrotka",
           "tekst": "Przy ognisku zasiadły wspomnienia.",
-          "styl_zrodlowy": "Refren",
+          "styl_zrodlowy": "Zwrotka2",
           "odstep_przed": false
         },
         {
-          "typ": "refren",
+          "typ": "zwrotka",
           "tekst": "Dziejów kraju uczą nas. (2x)",
-          "styl_zrodlowy": "Refren",
+          "styl_zrodlowy": "Zwrotka2",
           "odstep_przed": false
         },
         {
@@ -11532,87 +11642,87 @@
     },
     {
       "id": "ss-003",
+      "title": "Kolęda Starych Sęków",
+      "author": "sł. AI (Sztuczna Inteligencja) | muz. AI (Sztuczna Inteligencja) | wyk. https://suno.com",
+      "lyrics": "Za oknami cichy śnieg\nprzykrył ścieżki, dachy, drzewa,\nw domu płonie ciepły blask,\na nad stołem kolęda śpiewa.\nStare Sęki znów są tu,\nramię w ramię, jak za dawnych lat,\nŁowyń nosi w sercach nasz\nobozowy, dawny świat.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nNa wyjazdach, pośród dróg,\nprzy rozmowach długich, jasnych,\nkażdy wnosi własny śmiech,\na wspomnienia rosną w nas.\nGenia z Konradem dziś\nzapraszają — stół już czeka,\nbliscy, druhny, druhowie,\na za drzwiami noc daleka.\nNiech kolęda niesie się,\nniech życzliwość łączy nas,\nprzyjaciele, rodziny —\nniech rozjaśni święta czas.\nZaśpiewajmy razem dziś,\nniech popłynie dobry ton,\nBoże Narodzenie jest\nbliskością serc i ciepłem rąk.\nW tę magiczną, dobrą noc\nniech przyjaźń trwa przez cały rok,\nStare Sęki, wspólny krąg —\nniech kolęda niesie dom."
+    },
+    {
+      "id": "ss-004",
       "title": "Banda",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Precz smutki, niech zginą,\nwspomnienia niechaj płyną,\nobsiądźmy ogień wkoło\nz piosenką wesołą.\nUśmiechnij się jasno\na wszystkie troski zgasną,\npodajmy sobie ręce\nw piosence, w piosence.\nBo w naszej ferajnie przyjęte jest\nzabawić się fajnie i śpiewać też\ni zawsze mamy chęć na szał,\nbyleby śpiew wesoło brzmiał.\nBando, bando, rozstania nadszedł już czas,\nbando, bando, na zawsze złączyłaś nas.\nBando, bando, bez ciebie smutno i źle,\npożegnania to nie dla nas, o nie!\nWkrótce znów spotkamy się.\nNa żal nas nie bierzcie,\nbo dosyć smutku w mieście,\nniech żyje nasza banda,\na reszta – karamba!\nNam smutków nie trzeba,\ngdy w górze błękit nieba\na gwiazdy z mgiełką siną\nnad głową nam płyną.\nBo w naszej ferajnie przyjęte jest\nzabawić się fajnie i śpiewać też\ni w tym jest właśnie cała rzecz,\nże wszystkie smutki idą precz.\nBando, bando, rozstania nadszedł już czas,\nbando, bando, na zawsze złączyłaś nas.\nBando, bando, bez ciebie smutno i źle,\npożegnania to nie dla nas, o nie!\nWkrótce znów spotkamy się."
     },
     {
-      "id": "ss-004",
+      "id": "ss-005",
       "title": "Bieszczady",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Na głupotę nie ma rady.\nNie wchodziła w łeb nauka,\npojechałem więc w Bieszczady,\nby kowbojskich przygód szukać. (2x)\nHej Bieszczady, hej Bieszczady.\nTrza paść krowy nie ma rady.\nChciałem sobie pokowboić,\na tu trzeba krowy doić.\nChciałem sobie poturyścić.\na tu trzeba krowy czyścić.\nW snach marzyłem sobie kiedyś,\nże pokocham piękną ledi.\nNo i owszem za mną lata,\na na imię ma Łaciata. (2x)\nHej Bieszczady, hej Bieszczady.\nTrza paść krowy nie ma rady.\nChciałem sobie pokowboić,\na tu trzeba krowy doić.\nChciałem sobie poturyścić.\na tu trzeba krowy czyścić.\nTo nie życie dla kowboja,\nani też dla jego świty.\nKrowa mlekiem cię napoi,\nlecz nie zastąpi kobity. (2x)\nHej Bieszczady, hej Bieszczady.\nTrza paść krowy nie ma rady.\nChciałem sobie pokowboić,\na tu trzeba krowy doić.\nChciałem sobie poturyścić.\na tu trzeba krowy czyścić.\nOj żebym ja wcześniej wiedział,\nże tak trudno kowbojować\nLepiej bym już w domu siedział,\ni na WSR-olu studiował. (2x)\nHej Bieszczady, hej Bieszczady.\nTrza paść krowy nie ma rady.\nChciałem sobie pokowboić,\na tu trzeba krowy doić.\nChciałem sobie poturyścić.\na tu trzeba krowy czyścić."
     },
     {
-      "id": "ss-005",
+      "id": "ss-006",
       "title": "Bieszczadzkie anioły",
       "author": "sł. A.Ziemianin | muz.K.Myszkowski | wyk. Stare Dobre Małżeństwo",
-      "lyrics": "Anioły są takie ciche,\nzwłaszcza te w Bieszczadach.\nGdy spotkasz takiego w górach,\nwiele z nim nie pogadasz.\nNajwyżej na ucho ci powie,\ngdy będzie w dobrym humorze,\nże skrzydła nosi w plecaku,\nnawet przy dobrej pogodzie.\nAnioły są całe zielone,\nzwłaszcza te w Bieszczadach.\nŁatwo w trawie się kryją\ni w opuszczonych sadach.\nW zielone grają ukradkiem,\nnawet karty mają zielone.\nZielone mają pojęcie,\na nawet zielony kielonek.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię dotkną\njuż jesteś ich bratem.\nAnioły są całkiem samotne,\nzwłaszcza te w Bieszczadach.\nW kapliczkach zimą drzemią,\nchoć może im nie wypada.\nCzasem taki anioł samotny\nzapomni dokąd ma lecieć.\nI wtedy całe Bieszczady\nmają szaloną uciechę.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię dotkną\njuż jesteś ich bratem.\nAnioły są wiecznie ulotne,\nzwłaszcza te w Bieszczadach.\nNas też czasami nosi,\npo ich anielskich śladach.\nOne nam przyzwalają\ni skrzydłem wskazują drogę.\nI wtedy w nas się zapala,\nwieczny bieszczadzki ogień.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię dotkną\njuż jesteś ich bratem."
+      "lyrics": "Anioły są takie ciche,\nzwłaszcza te w Bieszczadach.\nGdy spotkasz takiego w górach,\nwiele z nim nie pogadasz.\nNajwyżej na ucho ci powie,\ngdy będzie w dobrym humorze,\nże skrzydła nosi w plecaku,\nnawet przy dobrej pogodzie.\nAnioły są całe zielone,\nzwłaszcza te w Bieszczadach.\nŁatwo w trawie się kryją\ni w opuszczonych sadach.\nW zielone grają ukradkiem,\nnawet karty mają zielone.\nZielone mają pojęcie,\na nawet zielony kielonek.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię trącą\njuż jesteś ich bratem.\nAnioły są całkiem samotne,\nzwłaszcza te w Bieszczadach.\nW kapliczkach zimą drzemią,\nchoć może im nie wypada.\nCzasem taki anioł samotny\nzapomni dokąd ma lecieć.\nI wtedy całe Bieszczady\nmają szaloną uciechę.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię musną\njuż jesteś ich bratem.\nAnioły są wiecznie ulotne,\nzwłaszcza te w Bieszczadach.\nNas też czasami nosi,\npo ich anielskich śladach.\nOne nam przyzwalają\ni skrzydłem wskazują drogę.\nI wtedy w nas się zapala,\nwieczny bieszczadzki ogień.\nAnioły bieszczadzkie,\nbieszczadzkie anioły.\nDużo w was radości\ni dobrej pogody.\nBieszczadzkie anioły,\nanioły bieszczadzkie.\nGdy skrzydłem cię musną\njuż jesteś ich bratem."
     },
     {
-      "id": "ss-006",
+      "id": "ss-007",
       "title": "Bratnie słowo",
       "author": "sł. ??? | muz. ??? | wyk. Stare Sęki",
       "lyrics": "Bratnie słowo sobie dajem,\nże wspomagać będziem wzajem.\nDruh druhowi druhnie druh,\nHasło znaj, czuj duch.\nByśmy zawsze pamiętali\nżeśmy bratnie słowo dali.\nDruh druhowi druhnie druh,\nHasło znaj, czuj duch.\nBacz by słowo sobie dane,\nbyło zawsze dotrzymane.\nDruh druhowi druhnie druh,\nHasło znaj, czuj duch.\nW troskach, smutkach i zmartwieniach,\nw dni pogodne i w dni cienia,\nw mroźny dzień i w chłodną noc\nprzyjaźń da ci moc."
     },
     {
-      "id": "ss-007",
+      "id": "ss-008",
       "title": "Chachary",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Stare baby powiadały,\nże chachary, wyzdychały.\nA chachary żyją i gorzałę piją.\nZ góry spoglądają.\nWszystkich w dupie mają.\nJedna baba drugiej babie\nwsadziła do dupy grabie.\nA chachary żyją i gorzałę piją.\nZ góry spoglądają.\nWszystkich w dupie mają.\nCztery konie zaprzęgają,\ngrabie z dupy wyciągają.\nA chachary żyją i gorzałę piją.\nZ góry spoglądają.\nWszystkich w dupie mają.\nJedna krzyczy, druga wrzeszczy,\na grabisko w dupie trzeszczy.\nA chachary żyją i gorzałę piją.\nZ góry spoglądają.\nWszystkich w dupie mają.\nA krakowiak, krakowiance,\nzrobił dziecko na słomiance.\nA chachary żyją i gorzałę piją.\nZ góry spoglądają.\nWszystkich w dupie mają.\nNa słomiance na dębowej\nżeby było mocne, zdrowe!\nA chachary żyją i gorzałę piją.\nZ góry spoglądają.\nWszystkich w dupie mają.\nNa ulicy Kołłątaja,\nzbiły baby policaja.\nA chachary żyją i gorzałę piją.\nZ góry spoglądają.\nWszystkich w dupie mają.\nRaz go w mordę, raz go w jaja,\nbiły baby policaja.\nA chachary żyją i gorzałę piją.\nZ góry spoglądają.\nWszystkich w dupie mają.\nZamiast wóz prowadzić bracie,\npij gorzałę i siedź w chacie.\nA chachary żyją i gorzałę piją.\nZ góry spoglądają.\nWszystkich w dupie mają.\nA mój wujek spod Sosnowca,\nstrącił nosem odrzutowca,\nA chachary żyją i gorzałę piją.\nZ góry spoglądają.\nWszystkich w dupie mają."
     },
     {
-      "id": "ss-008",
+      "id": "ss-009",
       "title": "Cygańska ballada",
       "author": "sł. Maria Terlikowska | muz. Edward Pałłasz | wyk. Sława Przybylska",
       "lyrics": "Czy słońce na niebie, czy wieczór zapada,\nwędruje po świecie cygańska ballada.\nI śpiewa wędrowcom w zielonych dąbrowach\njak dobrze z balladą wędrować.\nLa la, la laj, la la, la laj,\nJak dobrze z balladą wędrować.\nUsiądzie ballada przy ogniu wędrowca,\ni wrzuci do ognia gałązkę jałowca.\nKto raz się zachłysnął podobnym zapachem\nten nigdy nie uśnie pod dachem.\nLa la, la laj, la la, la laj,\nJak dobrze z balladą wędrować.\nWędruje ballada bez płaszcza i boso,\nzasypia z księżycem, a budzi się z rosą.\nI doli cygańskiej na żadną nie zmieni\nmelodia szerokich przestrzeni.\nLa la, la laj, la la, la laj,\nJak dobrze z balladą wędrować.\nSą inne piosenki dźwięczące jak młoty,\nwesołe melodie codziennej roboty.\nA ona jest ptakiem, a ona jest wiatrem\ncygańską tęsknotą za światem.\nLa la, la laj, la la, la laj,\nJak dobrze z balladą wędrować.\nNiejeden próbował namówić balladę,\nby poszła do miasta i wzięła posadę.\nŻe tam ją czekają przyjęcia i bale\na tutaj marnuje swój talent.\nLa la, la laj, la la, la laj,\nJak dobrze z balladą wędrować.\nZaśmiała się lekko cygańska ballada,\nnie dla niej kariera, nie dla niej posada.\nBo w mieście balladom jest duszno i obco\ni któż by zaśpiewał wędrowcom.\nLa la, la laj, la la, la laj,\nJak dobrze z balladą wędrować.\nI poszła ballada na wieczną włóczęgę,\ni śpiewa wędrowcom cygańską piosenkę.\nWieczorem pod jednym sypiają namiotem\ni nigdy nie przyjdą z powrotem.\nLa la, la laj, la la, la laj,\nJak dobrze z balladą wędrować.\nA kiedy Cyganie do miasta odjadą,\nzostawią cię w lesie cygańska ballado.\nI może po roku pod starym namiotem\nodnajdę balladę z powrotem."
     },
     {
-      "id": "ss-009",
+      "id": "ss-010",
       "title": "Czar ogniska",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Przygasa ognisko, otula je mgła\nŚwierszcz na swych skrzypeczkach nocny koncert gra.\nA więc wszyscy razem zawtórujmy mu\nDobranoc, dobranoc, spokojnego snu.\nI zatoczmy kręgiem w koło\nRzućmy czar w ognisko\nNiech się spełnią nam marzenia\nNiech się spełni wszystko.\nŻeby jutro było słońce,\nPtak mógł w gniazdo wrócić,\nAby wierzba nie płakała\nI przestała smucić.\nWygasło ognisko, jeszcze w oczach żar.\nSenne drzewa szumią, więc my jeszcze raz\nZanućmy cichutko, zawtórujmy im,\nDobranoc, dobranoc, niech się dobrze śni\nI zatoczmy kręgiem w koło\nRzućmy czar w ognisko\nNiech się spełnią nam marzenia\nNiech się spełni wszystko.\nŻeby jutro było słońce,\nPtak mógł w gniazdo wrócić,\nAby wierzba nie płakała\nI przestała smucić."
     },
     {
-      "id": "ss-010",
+      "id": "ss-011",
       "title": "Czarne oczy (Gdybym miał gitarę)",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Gdybym miał gitarę,\nto bym na niej grał.\nOpowiedziałbym o swej miłości,\nktórą przeżyłem sam. (2x)\nA wszystko te czarne oczy,\ngdybym ja je miał.\nZa te czarne, cudne oczęta\nserce, duszę bym dał. (2x)\nFajki ja nie palę,\nwódki nie piję.\nTylko z żalu, z żalu wielkiego\nledwie co żyję. (2x)\nA wszystko te czarne oczy,\ngdybym ja je miał.\nZa te czarne, cudne oczęta\nserce, duszę bym dał. (2x)\nLudzie mówią głupiś,\npo coś ty ją brał?\nPo coś to dziewczę, czarne, figlarne,\nmocno pokochał. (2x)\nA wszystko te czarne oczy,\ngdybym ja je miał.\nZa te czarne, cudne oczęta\nserce, duszę bym dał. (2x)"
     },
     {
-      "id": "ss-011",
+      "id": "ss-012",
       "title": "Czerwony pas",
       "author": "sł. Józef Korzeniowski | muz. Karol Kurpiński",
       "lyrics": "Czerwony pas, za pasem broń,\ni topór, co błyszczy z dala.\nWesoła myśl, swobodna dłoń.\nTo strój, to życie górala.\nTam szum Prutu, Czeremoszu\nHucułom przygrywa,\na wesoła kołomyjka\ndo tańca porywa.\nDla Hucuła nie ma życia\njak na połoninie,\ngdy go losy w doły rzucą,\nwnet z tęsknoty ginie.\nGdy świeży liść okryje bór,\ni Czarnohora ściemnieje.\nNiech dzwoni flet, niech ryczy róg.\nOdżyły nasze nadzieje.\nTam szum Prutu, Czeremoszu\nHucułom przygrywa,\na wesoła kołomyjka\ndo tańca porywa.\nDla Hucuła nie ma życia\njak na połoninie,\ngdy go losy w doły rzucą,\nwnet z tęsknoty ginie.\nPękł rzeki grzbiet, popłynął lód.\nCzeremosz szumi po skale.\nNuż w dobry czas, kędziory trzód\nWeseli kąpcie górale.\nTam szum Prutu, Czeremoszu\nHucułom przygrywa,\na wesoła kołomyjka\ndo tańca porywa.\nDla Hucuła nie ma życia\njak na połoninie,\ngdy go losy w doły rzucą,\nwnet z tęsknoty ginie.\nPołonin step na szczytach gór.\nTam trawa w pas się podnosi.\nTam ciasnych miedz nie ciągnie sznur.\nTam żaden pan ich nie kosi.\nTam szum Prutu, Czeremoszu\nHucułom przygrywa,\na wesoła kołomyjka\ndo tańca porywa.\nDla Hucuła nie ma życia\njak na połoninie,\ngdy go losy w doły rzucą,\nwnet z tęsknoty ginie.\nA gdy już mróz posrebrzy las,\nładujcie ostrożnie konie.\nWy z plonem swym witajcie nas,\nmy z czarką podamy dłonie.\nTam szum Prutu, Czeremoszu\nHucułom przygrywa,\na wesoła kołomyjka\ndo tańca porywa.\nDla Hucuła nie ma życia\njak na połoninie,\ngdy go losy w doły rzucą,\nwnet z tęsknoty ginie."
     },
     {
-      "id": "ss-012",
+      "id": "ss-013",
       "title": "Dalej wesoło",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Dalej, wesoło niech popłynie gromki śpiew,\nNiech stutysięcznym echem zabrzmi pośród drzew,\nNiech spędzi z czoła wszelki smutek, wszelki cień.\nWszak słoneczny mamy dzień!\nTra la la la la la la la\nW sercu radość się rozpala.\nTra la la la la la la la\nChcemy słońca, chcemy żyć.\nHarce, wycieczki, obozowych przeżyć moc,\nPiosnki gorące, mknące jak kamyki z proc,\nSerca złączone bratnich uczuć cudną grą\nPozdrowienia ku nam ślą.\nTra la la la la la la la\nW sercu radość się rozpala.\nTra la la la la la la la\nChcemy słońca, chcemy żyć.\nRaźno harcerze maszerują: raz, dwa, trzy,\nPrężne ich stopy krzeszą w marszu lotne skry\nIdą zdobywać zbrojni w oczu blask i stal\nLśniącą słońcem światów dal."
     },
     {
-      "id": "ss-013",
+      "id": "ss-014",
       "title": "Deszcz jesienny, deszcz",
       "author": "sł. Marian Matuszkiewicz | muz. Marian Matuszkiewicz",
       "lyrics": "Deszcz, jesienny deszcz,\nsmutne pieśni gra.\nMokną na nim karabiny,\nhełmy kryje rdza.\nNieś po rosie w dal,\nw zapłakany świat.\nPrzemoczone pod plecakiem\nOsiemnaście lat.\nNieś po rosie w dal,\nw zapłakany świat.\nPrzemoczone pod plecakiem\nOsiemnaście lat\nGdzieś daleko stąd\nnoc zapada znów.\nCiemna główka twej dziewczyny\nchyli się do snu.\nMoże właśnie dziś\npatrzy w mroczną mgłę.\nNieś po rosie w dal,\nw zapłakany świat.\nPrzemoczone pod plecakiem\nOsiemnaście lat.\nNieś po rosie w dal,\nw zapłakany świat.\nPrzemoczone pod plecakiem\nOsiemnaście lat\nDeszcz jesienny, deszcz,\nbębni w hełmu stal.\nIdziesz młody żołnierzyku\ngdzieś w nieznaną dal.\nNieś po rosie w dal,\nw zapłakany świat.\nPrzemoczone pod plecakiem\nOsiemnaście lat.\nNieś po rosie w dal,\nw zapłakany świat.\nPrzemoczone pod plecakiem\nOsiemnaście lat"
     },
     {
-      "id": "ss-014",
+      "id": "ss-015",
       "title": "Druhno daj się pocałować",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Dziś drużyna nasza ustaliła,\nże nie będzie z chłopcami chodziła,\nże będziemy wierne swojej cnocie.\nCałusa nie damy hołocie.\nDruhno, druhno, daj się pocałować .\nDruhno, druhno, czemu buzię chowasz.\nDruhno, druhno, przecież nikt nie widzi nas.\nDruhno, pocałuj chociaż raz.\nZgrabne nóżki bez pończoszek miały.\nSame oczka za nimi latały.\nChoć spódniczka także modnie kusa.\nHołocie nie damy całusa.\nDruhno, druhno, daj się pocałować .\nDruhno, druhno, czemu buzię chowasz.\nDruhno, druhno, przecież nikt nie widzi nas.\nDruhno, pocałuj chociaż raz.\nChociaż ciągle za nami chodzili,\nchociaż modne dżinsy wciąż nosili,\nchociaż mieli włosy na Tytusa.\nHołocie nie damy całusa.\nDruhno, druhno, daj się pocałować .\nDruhno, druhno, czemu buzię chowasz.\nDruhno, druhno, przecież nikt nie widzi nas.\nDruhno, pocałuj chociaż raz."
     },
     {
-      "id": "ss-015",
+      "id": "ss-016",
       "title": "Echo",
       "author": "sł. ??? | muz. ???",
       "lyrics": "Kołysze wiatr słonecznym łanem,\npołyskującym w słońcu zbóż.\nW daleką drogę, drogę, drogę wyruszamy,\nz wesołą pieśnią wyruszamy w drogę już.\nEcho, echo, echo, echo\ndziś wyruszamy już.\nEcho, echo, echo, echo\ndziś wyruszamy już.\nGorąco kraj nasz miłujemy.\nMy dzieci wiosek, dzieci miast.\nI leci, leci nasza pieśń o ziemi,\no ziemi, której oddał serce każdy z nas.\nEcho, echo, echo, echo\ndziś wyruszamy już.\nEcho, echo, echo, echo\ndziś wyruszamy już.\nA kiedy zmrok na ziemię spłynie,\nrozpocznie księżyc nocny marsz.\nI znajdzie obóz, znajdzie obóz nasz w gęstwinie\nTo całą nockę będzie trzymał srebrną straż.\nEcho, echo, echo, echo\ndziś wyruszamy już.\nEcho, echo, echo, echo\ndziś wyruszamy już."
-    },
-    {
-      "id": "ss-016",
-      "title": "Elbajo",
-      "author": "sł. ??? | muz. ???",
-      "lyrics": "Nad Brazylią zapada już zmrok.\nSłońce zaszło i księżyc już zgasł.\nA pampasy wciąż nucą tę pieśń:\nEl bayo, el bayo, el bayo!\nPa pa pa solo el bayo!\nNiesie wiatr poprzez kawowe pola.\nDu, du, du solo el bayo!\nW ognistym rytmie te dwa słowa brzmią:\nEl bayo!\nNiebo całe jaśnieje od gwiazd.\nI księżyca czarowny lśni blask.\nChłopców chór śpiewa piosenkę tę:\nEl bayo, el bayo, el bayo!\nPa pa pa solo el bayo!\nNiesie wiatr poprzez kawowe pola.\nDu, du, du solo el bayo!\nW ognistym rytmie te dwa słowa brzmią:\nEl bayo!"
     },
     {
       "id": "ss-017",
@@ -11696,7 +11806,7 @@
       "id": "ss-030",
       "title": "Kara Kum",
       "author": "sł. Regina Walczak | muz. Regina Walczak",
-      "lyrics": "W gęstym lesie widać cienie.\nKara kum o kara kum.\nTo na zwiady mkną jelenie.\nKara kum o kara kum.\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum o,\nkara kum o kara kum.\nNa polanie w środku lasu.\nKara kum o kara kum.\nUstawili rząd szałasów.\nKara kum o kara kum\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum o,\nkara kum o kara kum.\nRzekł raz jeleń do jelenia\nkara kum o kara kum.\nNie bój się własnego cienia.\nKara kum o kara kum.\nA gdy ujrzysz go w oddali,\npowiedz głośno hasło Kali\nKara kum o kara kum o,\nkara kum o kara kum."
+      "lyrics": "W gęstym lesie widać cienie.\nKara kum o kara kum.\nTo na zwiady mkną jelenie.\nKara kum o kara kum.\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum,\no kara kum o kara kum.\nNa polanie w środku lasu.\nKara kum o kara kum.\nUstawili rząd szałasów.\nKara kum o kara kum\nDziki okrzyk słychać w dali,\nto jeleni hasło kali.\nKara kum o kara kum,\no kara kum o kara kum.\nRzekł raz jeleń do jelenia\nkara kum o kara kum.\nNie bój się własnego cienia.\nKara kum o kara kum.\nA gdy ujrzysz go w oddali,\npowiedz głośno hasło Kali\nKara kum o kara kum,\no kara kum o kara kum."
     },
     {
       "id": "ss-031",
